@@ -1,0 +1,1141 @@
+
+==============================
+Testing Random Forest max_depth = 50
+==============================
+Processing dataset: train-train.csv
+23 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 555.99156 seconds
+Random Forest Depths -> Avg:46.93, Max:50, Min:42
+Testing Time: 7.90419 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9942    0.9858    0.9900    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9968    0.9928    0.9948   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146627    1678]
+ [   4173  289153]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.29319 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    260919
+           1     0.9992    0.9999    0.9995     29912
+
+    accuracy                         0.9999    290831
+   macro avg     0.9996    0.9999    0.9997    290831
+weighted avg     0.9999    0.9999    0.9999    290831
+
+[[260894     25]
+ [     2  29910]]
+Processing dataset: train-train.csv
+24 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 548.78859 seconds
+Random Forest Depths -> Avg:47.23, Max:50, Min:43
+Testing Time: 8.10094 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9941    0.9856    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9927    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146591    1714]
+ [   4228  289098]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.29541 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260898
+           1     0.9992    0.9999    0.9996     29914
+
+    accuracy                         0.9999    290812
+   macro avg     0.9996    0.9999    0.9998    290812
+weighted avg     0.9999    0.9999    0.9999    290812
+
+[[260875     23]
+ [     3  29911]]
+Processing dataset: train-train.csv
+25 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 549.14776 seconds
+Random Forest Depths -> Avg:47.20, Max:50, Min:42
+Testing Time: 8.05883 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9942    0.9855    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9926    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146607    1698]
+ [   4250  289076]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.26307 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260863
+           1     0.9993    0.9999    0.9996     29911
+
+    accuracy                         0.9999    290774
+   macro avg     0.9996    0.9999    0.9998    290774
+weighted avg     0.9999    0.9999    0.9999    290774
+
+[[260841     22]
+ [     3  29908]]
+Processing dataset: train-train.csv
+26 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 587.12071 seconds
+Random Forest Depths -> Avg:46.46, Max:50, Min:41
+Testing Time: 7.87577 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9942    0.9858    0.9900    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9968    0.9927    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146620    1685]
+ [   4178  289148]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.38122 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260921
+           1     0.9992    0.9999    0.9996     29912
+
+    accuracy                         0.9999    290833
+   macro avg     0.9996    0.9999    0.9998    290833
+weighted avg     0.9999    0.9999    0.9999    290833
+
+[[260898     23]
+ [     3  29909]]
+Processing dataset: train-train.csv
+27 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 579.34102 seconds
+Random Forest Depths -> Avg:47.06, Max:50, Min:41
+Testing Time: 7.96939 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9941    0.9856    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9927    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146583    1722]
+ [   4210  289116]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.26285 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    260927
+           1     0.9991    0.9999    0.9995     29911
+
+    accuracy                         0.9999    290838
+   macro avg     0.9996    0.9999    0.9997    290838
+weighted avg     0.9999    0.9999    0.9999    290838
+
+[[260901     26]
+ [     3  29908]]
+Processing dataset: train-train.csv
+28 TotBytes, Dur, udt, rsvp, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 579.60316 seconds
+Random Forest Depths -> Avg:46.88, Max:50, Min:42
+Testing Time: 8.14855 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9942    0.9858    0.9900    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9968    0.9928    0.9948   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146627    1678]
+ [   4169  289157]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27902 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260921
+           1     0.9993    0.9999    0.9996     29914
+
+    accuracy                         0.9999    290835
+   macro avg     0.9996    0.9999    0.9998    290835
+weighted avg     0.9999    0.9999    0.9999    290835
+
+[[260900     21]
+ [     3  29911]]
+
+==============================
+Testing Random Forest max_depth = 45
+==============================
+Processing dataset: train-train.csv
+23 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 558.72062 seconds
+Random Forest Depths -> Avg:44.78, Max:45, Min:42
+Testing Time: 7.92653 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9943    0.9857    0.9900    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9968    0.9927    0.9948   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146641    1664]
+ [   4184  289142]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.23336 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    260895
+           1     0.9991    0.9999    0.9995     29911
+
+    accuracy                         0.9999    290806
+   macro avg     0.9996    0.9999    0.9997    290806
+weighted avg     0.9999    0.9999    0.9999    290806
+
+[[260869     26]
+ [     3  29908]]
+Processing dataset: train-train.csv
+24 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 551.43435 seconds
+Random Forest Depths -> Avg:44.77, Max:45, Min:43
+Testing Time: 8.50678 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9941    0.9856    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9926    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146603    1702]
+ [   4234  289092]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.39938 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260880
+           1     0.9992    0.9999    0.9996     29914
+
+    accuracy                         0.9999    290794
+   macro avg     0.9996    0.9999    0.9998    290794
+weighted avg     0.9999    0.9999    0.9999    290794
+
+[[260857     23]
+ [     2  29912]]
+Processing dataset: train-train.csv
+25 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 549.48415 seconds
+Random Forest Depths -> Avg:44.85, Max:45, Min:42
+Testing Time: 8.16059 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9943    0.9855    0.9899    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9968    0.9926    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146647    1658]
+ [   4249  289077]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.24828 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260830
+           1     0.9993    1.0000    0.9996     29905
+
+    accuracy                         0.9999    290735
+   macro avg     0.9996    0.9999    0.9998    290735
+weighted avg     0.9999    0.9999    0.9999    290735
+
+[[260808     22]
+ [     1  29904]]
+Processing dataset: train-train.csv
+26 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 585.78711 seconds
+Random Forest Depths -> Avg:44.72, Max:45, Min:41
+Testing Time: 7.93781 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9942    0.9858    0.9900    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9968    0.9928    0.9948   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146626    1679]
+ [   4163  289163]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27041 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260931
+           1     0.9993    0.9999    0.9996     29911
+
+    accuracy                         0.9999    290842
+   macro avg     0.9996    0.9999    0.9998    290842
+weighted avg     0.9999    0.9999    0.9999    290842
+
+[[260909     22]
+ [     4  29907]]
+Processing dataset: train-train.csv
+27 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 576.12024 seconds
+Random Forest Depths -> Avg:44.82, Max:45, Min:41
+Testing Time: 8.24640 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9940    0.9857    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9927    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146556    1749]
+ [   4192  289134]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27861 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    260972
+           1     0.9992    0.9999    0.9995     29911
+
+    accuracy                         0.9999    290883
+   macro avg     0.9996    0.9999    0.9997    290883
+weighted avg     0.9999    0.9999    0.9999    290883
+
+[[260947     25]
+ [     4  29907]]
+Processing dataset: train-train.csv
+28 TotBytes, Dur, udt, rsvp, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 580.29763 seconds
+Random Forest Depths -> Avg:44.69, Max:45, Min:42
+Testing Time: 8.09259 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9941    0.9857    0.9899    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9927    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146580    1725]
+ [   4185  289141]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.26988 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260956
+           1     0.9992    0.9999    0.9996     29910
+
+    accuracy                         0.9999    290866
+   macro avg     0.9996    0.9999    0.9998    290866
+weighted avg     0.9999    0.9999    0.9999    290866
+
+[[260933     23]
+ [     2  29908]]
+
+==============================
+Testing Random Forest max_depth = 40
+==============================
+Processing dataset: train-train.csv
+23 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 553.73423 seconds
+Random Forest Depths -> Avg:40.00, Max:40, Min:40
+Testing Time: 7.93307 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9942    0.9857    0.9899    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9968    0.9927    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146625    1680]
+ [   4206  289120]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.29504 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260888
+           1     0.9992    1.0000    0.9996     29912
+
+    accuracy                         0.9999    290800
+   macro avg     0.9996    0.9999    0.9998    290800
+weighted avg     0.9999    0.9999    0.9999    290800
+
+[[260863     25]
+ [     1  29911]]
+Processing dataset: train-train.csv
+24 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 555.70943 seconds
+Random Forest Depths -> Avg:40.00, Max:40, Min:40
+Testing Time: 8.05338 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9941    0.9856    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9927    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146579    1726]
+ [   4227  289099]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.26632 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260915
+           1     0.9993    1.0000    0.9996     29910
+
+    accuracy                         0.9999    290825
+   macro avg     0.9996    0.9999    0.9998    290825
+weighted avg     0.9999    0.9999    0.9999    290825
+
+[[260893     22]
+ [     1  29909]]
+Processing dataset: train-train.csv
+25 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 663.16268 seconds
+Random Forest Depths -> Avg:40.00, Max:40, Min:40
+Testing Time: 8.44623 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9940    0.9856    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9926    0.9946   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146566    1739]
+ [   4237  289089]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27436 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260924
+           1     0.9993    0.9999    0.9996     29904
+
+    accuracy                         0.9999    290828
+   macro avg     0.9996    0.9999    0.9998    290828
+weighted avg     0.9999    0.9999    0.9999    290828
+
+[[260902     22]
+ [     3  29901]]
+Processing dataset: train-train.csv
+26 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 589.90444 seconds
+Random Forest Depths -> Avg:40.00, Max:40, Min:40
+Testing Time: 8.22501 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9941    0.9858    0.9899    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9928    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146580    1725]
+ [   4160  289166]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.24118 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    260979
+           1     0.9993    0.9998    0.9995     29912
+
+    accuracy                         0.9999    290891
+   macro avg     0.9996    0.9999    0.9997    290891
+weighted avg     0.9999    0.9999    0.9999    290891
+
+[[260957     22]
+ [     5  29907]]
+Processing dataset: train-train.csv
+27 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 575.15618 seconds
+Random Forest Depths -> Avg:40.00, Max:40, Min:40
+Testing Time: 8.19455 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9940    0.9858    0.9899    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9928    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146566    1739]
+ [   4154  289172]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.28506 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    260998
+           1     0.9991    0.9999    0.9995     29913
+
+    accuracy                         0.9999    290911
+   macro avg     0.9996    0.9999    0.9997    290911
+weighted avg     0.9999    0.9999    0.9999    290911
+
+[[260972     26]
+ [     3  29910]]
+Processing dataset: train-train.csv
+28 TotBytes, Dur, udt, rsvp, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 577.86146 seconds
+Random Forest Depths -> Avg:40.00, Max:40, Min:40
+Testing Time: 8.22366 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9941    0.9858    0.9900    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9928    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146598    1707]
+ [   4158  289168]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.22528 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260961
+           1     0.9993    0.9999    0.9996     29914
+
+    accuracy                         0.9999    290875
+   macro avg     0.9996    0.9999    0.9998    290875
+weighted avg     0.9999    0.9999    0.9999    290875
+
+[[260939     22]
+ [     4  29910]]
+
+==============================
+Testing Random Forest max_depth = 35
+==============================
+Processing dataset: train-train.csv
+23 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 551.01265 seconds
+Random Forest Depths -> Avg:35.00, Max:35, Min:35
+Testing Time: 8.08949 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9940    0.9856    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9927    0.9946   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146557    1748]
+ [   4221  289105]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.25319 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    260944
+           1     0.9992    0.9999    0.9995     29909
+
+    accuracy                         0.9999    290853
+   macro avg     0.9996    0.9999    0.9997    290853
+weighted avg     0.9999    0.9999    0.9999    290853
+
+[[260919     25]
+ [     2  29907]]
+Processing dataset: train-train.csv
+24 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 549.64933 seconds
+Random Forest Depths -> Avg:35.00, Max:35, Min:35
+Testing Time: 8.26166 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9941    0.9856    0.9898    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9926    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146592    1713]
+ [   4233  289093]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.21603 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260895
+           1     0.9993    1.0000    0.9996     29911
+
+    accuracy                         0.9999    290806
+   macro avg     0.9996    0.9999    0.9998    290806
+weighted avg     0.9999    0.9999    0.9999    290806
+
+[[260873     22]
+ [     1  29910]]
+Processing dataset: train-train.csv
+25 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 544.10419 seconds
+Random Forest Depths -> Avg:35.00, Max:35, Min:35
+Testing Time: 8.33200 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9939    0.9855    0.9897    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9966    0.9926    0.9946   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146527    1778]
+ [   4243  289083]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27535 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260949
+           1     0.9993    0.9999    0.9996     29912
+
+    accuracy                         0.9999    290861
+   macro avg     0.9996    0.9999    0.9998    290861
+weighted avg     0.9999    0.9999    0.9999    290861
+
+[[260928     21]
+ [     3  29909]]
+Processing dataset: train-train.csv
+26 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 587.86232 seconds
+Random Forest Depths -> Avg:35.00, Max:35, Min:35
+Testing Time: 8.23356 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9940    0.9860    0.9900    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9929    0.9948   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146573    1732]
+ [   4095  289231]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.26035 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    261045
+           1     0.9993    0.9998    0.9995     29918
+
+    accuracy                         0.9999    290963
+   macro avg     0.9996    0.9999    0.9997    290963
+weighted avg     0.9999    0.9999    0.9999    290963
+
+[[261023     22]
+ [     5  29913]]
+Processing dataset: train-train.csv
+27 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 577.60722 seconds
+Random Forest Depths -> Avg:35.00, Max:35, Min:35
+Testing Time: 8.14598 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9940    0.9859    0.9899    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9928    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146567    1738]
+ [   4144  289182]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.30477 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    261003
+           1     0.9992    0.9999    0.9996     29917
+
+    accuracy                         0.9999    290920
+   macro avg     0.9996    0.9999    0.9998    290920
+weighted avg     0.9999    0.9999    0.9999    290920
+
+[[260980     23]
+ [     3  29914]]
+Processing dataset: train-train.csv
+28 TotBytes, Dur, udt, rsvp, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 579.67366 seconds
+Random Forest Depths -> Avg:35.00, Max:35, Min:35
+Testing Time: 8.25199 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9940    0.9857    0.9899    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9927    0.9947   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+[[6146571    1734]
+ [   4193  289133]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27396 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260958
+           1     0.9993    1.0000    0.9996     29909
+
+    accuracy                         0.9999    290867
+   macro avg     0.9996    0.9999    0.9998    290867
+weighted avg     0.9999    0.9999    0.9999    290867
+
+[[260936     22]
+ [     1  29908]]
+
+==============================
+Testing Random Forest max_depth = 30
+==============================
+Processing dataset: train-train.csv
+23 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 552.09644 seconds
+Random Forest Depths -> Avg:30.00, Max:30, Min:30
+Testing Time: 8.07224 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9936    0.9844    0.9890    293326
+
+    accuracy                         0.9990   6441631
+   macro avg     0.9964    0.9920    0.9942   6441631
+weighted avg     0.9990    0.9990    0.9990   6441631
+
+[[6146458    1847]
+ [   4577  288749]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27697 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260687
+           1     0.9992    0.9999    0.9996     29909
+
+    accuracy                         0.9999    290596
+   macro avg     0.9996    0.9999    0.9998    290596
+weighted avg     0.9999    0.9999    0.9999    290596
+
+[[260663     24]
+ [     2  29907]]
+Processing dataset: train-train.csv
+24 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 548.93839 seconds
+Random Forest Depths -> Avg:30.00, Max:30, Min:30
+Testing Time: 7.92879 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9935    0.9843    0.9889    293326
+
+    accuracy                         0.9990   6441631
+   macro avg     0.9964    0.9920    0.9942   6441631
+weighted avg     0.9990    0.9990    0.9990   6441631
+
+[[6146424    1881]
+ [   4607  288719]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.25072 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260690
+           1     0.9992    0.9999    0.9996     29910
+
+    accuracy                         0.9999    290600
+   macro avg     0.9996    0.9999    0.9998    290600
+weighted avg     0.9999    0.9999    0.9999    290600
+
+[[260667     23]
+ [     2  29908]]
+Processing dataset: train-train.csv
+25 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 542.29594 seconds
+Random Forest Depths -> Avg:30.00, Max:30, Min:30
+Testing Time: 8.30775 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9936    0.9843    0.9889    293326
+
+    accuracy                         0.9990   6441631
+   macro avg     0.9964    0.9920    0.9942   6441631
+weighted avg     0.9990    0.9990    0.9990   6441631
+
+[[6146443    1862]
+ [   4602  288724]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.26883 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260674
+           1     0.9993    0.9999    0.9996     29912
+
+    accuracy                         0.9999    290586
+   macro avg     0.9996    0.9999    0.9998    290586
+weighted avg     0.9999    0.9999    0.9999    290586
+
+[[260653     21]
+ [     3  29909]]
+Processing dataset: train-train.csv
+26 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 591.81786 seconds
+Random Forest Depths -> Avg:30.00, Max:30, Min:30
+Testing Time: 8.07040 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9935    0.9848    0.9891    293326
+
+    accuracy                         0.9990   6441631
+   macro avg     0.9964    0.9922    0.9943   6441631
+weighted avg     0.9990    0.9990    0.9990   6441631
+
+[[6146425    1880]
+ [   4460  288866]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27589 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260833
+           1     0.9993    0.9998    0.9996     29913
+
+    accuracy                         0.9999    290746
+   macro avg     0.9996    0.9999    0.9998    290746
+weighted avg     0.9999    0.9999    0.9999    290746
+
+[[260812     21]
+ [     5  29908]]
+Processing dataset: train-train.csv
+27 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 570.92933 seconds
+Random Forest Depths -> Avg:30.00, Max:30, Min:30
+Testing Time: 8.01305 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9937    0.9845    0.9890    293326
+
+    accuracy                         0.9990   6441631
+   macro avg     0.9965    0.9921    0.9943   6441631
+weighted avg     0.9990    0.9990    0.9990   6441631
+
+[[6146466    1839]
+ [   4561  288765]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.27598 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    260691
+           1     0.9991    0.9999    0.9995     29913
+
+    accuracy                         0.9999    290604
+   macro avg     0.9996    0.9999    0.9997    290604
+weighted avg     0.9999    0.9999    0.9999    290604
+
+[[260665     26]
+ [     4  29909]]
+Processing dataset: train-train.csv
+28 TotBytes, Dur, udt, rsvp, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 584.47148 seconds
+Random Forest Depths -> Avg:30.00, Max:30, Min:30
+Testing Time: 8.20461 seconds
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9937    0.9845    0.9891    293326
+
+    accuracy                         0.9990   6441631
+   macro avg     0.9965    0.9921    0.9943   6441631
+weighted avg     0.9990    0.9990    0.9990   6441631
+
+[[6146486    1819]
+ [   4549  288777]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.26102 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    260682
+           1     0.9993    0.9999    0.9996     29914
+
+    accuracy                         0.9999    290596
+   macro avg     0.9996    0.9999    0.9998    290596
+weighted avg     0.9999    0.9999    0.9999    290596
+
+[[260660     22]
+ [     3  29911]]
+
+==============================
+Testing Random Forest max_depth = 25
+==============================
+Processing dataset: train-train.csv
+23 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 549.13160 seconds
+Random Forest Depths -> Avg:25.00, Max:25, Min:25
+Testing Time: 7.34523 seconds
+              precision    recall  f1-score   support
+
+           0     0.9989    0.9996    0.9993   6148305
+           1     0.9922    0.9763    0.9842    293326
+
+    accuracy                         0.9986   6441631
+   macro avg     0.9955    0.9880    0.9917   6441631
+weighted avg     0.9986    0.9986    0.9986   6441631
+
+[[6146055    2250]
+ [   6948  286378]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.25695 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    258721
+           1     0.9989    0.9999    0.9994     29907
+
+    accuracy                         0.9999    288628
+   macro avg     0.9995    0.9999    0.9997    288628
+weighted avg     0.9999    0.9999    0.9999    288628
+
+[[258689     32]
+ [     3  29904]]
+Processing dataset: train-train.csv
+24 TotBytes, Dur, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 547.69812 seconds
+Random Forest Depths -> Avg:25.00, Max:25, Min:25
+Testing Time: 7.47742 seconds
+              precision    recall  f1-score   support
+
+           0     0.9988    0.9996    0.9992   6148305
+           1     0.9923    0.9754    0.9838    293326
+
+    accuracy                         0.9985   6441631
+   macro avg     0.9956    0.9875    0.9915   6441631
+weighted avg     0.9985    0.9985    0.9985   6441631
+
+[[6146095    2210]
+ [   7221  286105]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.28618 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    258414
+           1     0.9991    0.9999    0.9995     29901
+
+    accuracy                         0.9999    288315
+   macro avg     0.9996    0.9999    0.9997    288315
+weighted avg     0.9999    0.9999    0.9999    288315
+
+[[258388     26]
+ [     3  29898]]
+Processing dataset: train-train.csv
+25 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 654.58527 seconds
+Random Forest Depths -> Avg:25.00, Max:25, Min:25
+Testing Time: 8.46524 seconds
+              precision    recall  f1-score   support
+
+           0     0.9988    0.9996    0.9992   6148305
+           1     0.9921    0.9745    0.9832    293326
+
+    accuracy                         0.9985   6441631
+   macro avg     0.9954    0.9871    0.9912   6441631
+weighted avg     0.9985    0.9985    0.9985   6441631
+
+[[6146033    2272]
+ [   7477  285849]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.31065 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    258216
+           1     0.9992    0.9999    0.9995     29905
+
+    accuracy                         0.9999    288121
+   macro avg     0.9996    0.9999    0.9997    288121
+weighted avg     0.9999    0.9999    0.9999    288121
+
+[[258192     24]
+ [     3  29902]]
+Processing dataset: train-train.csv
+26 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 703.15299 seconds
+Random Forest Depths -> Avg:25.00, Max:25, Min:25
+Testing Time: 8.37910 seconds
+              precision    recall  f1-score   support
+
+           0     0.9989    0.9996    0.9993   6148305
+           1     0.9922    0.9774    0.9848    293326
+
+    accuracy                         0.9986   6441631
+   macro avg     0.9956    0.9885    0.9920   6441631
+weighted avg     0.9986    0.9986    0.9986   6441631
+
+[[6146058    2247]
+ [   6626  286700]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.31840 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    259036
+           1     0.9992    0.9999    0.9996     29911
+
+    accuracy                         0.9999    288947
+   macro avg     0.9996    0.9999    0.9998    288947
+weighted avg     0.9999    0.9999    0.9999    288947
+
+[[259012     24]
+ [     2  29909]]
+Processing dataset: train-train.csv
+27 TotBytes, Dur, udt, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 689.39617 seconds
+Random Forest Depths -> Avg:25.00, Max:25, Min:25
+Testing Time: 8.27530 seconds
+              precision    recall  f1-score   support
+
+           0     0.9988    0.9996    0.9992   6148305
+           1     0.9918    0.9751    0.9834    293326
+
+    accuracy                         0.9985   6441631
+   macro avg     0.9953    0.9874    0.9913   6441631
+weighted avg     0.9985    0.9985    0.9985   6441631
+
+[[6145950    2355]
+ [   7305  286021]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.28991 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    258467
+           1     0.9991    0.9999    0.9995     29909
+
+    accuracy                         0.9999    288376
+   macro avg     0.9996    0.9999    0.9997    288376
+weighted avg     0.9999    0.9999    0.9999    288376
+
+[[258441     26]
+ [     4  29905]]
+Processing dataset: train-train.csv
+28 TotBytes, Dur, udt, rsvp, State, arp, udp, SrcBytes, ipv6-icmp, icmp, tcp, Dport, esp, Sport, llc, ipv6, rtp, pim, gre, unas, TotPkts, Label, Dir, ipnip, igmp, rtcp, ipx/spx, rarp
+--- Stage 1 with Random Forest ---
+Training Time: 695.40398 seconds
+Random Forest Depths -> Avg:25.00, Max:25, Min:25
+Testing Time: 8.31047 seconds
+              precision    recall  f1-score   support
+
+           0     0.9988    0.9996    0.9992   6148305
+           1     0.9923    0.9756    0.9839    293326
+
+    accuracy                         0.9985   6441631
+   macro avg     0.9956    0.9876    0.9916   6441631
+weighted avg     0.9985    0.9985    0.9985   6441631
+
+[[6146087    2218]
+ [   7156  286170]]
+------ Stage 2 with Decision Tree ------
+Training Time: 1.30221 seconds
+Tree Depth (Stage2): 12
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    0.9999    258481
+           1     0.9992    1.0000    0.9996     29907
+
+    accuracy                         0.9999    288388
+   macro avg     0.9996    0.9999    0.9998    288388
+weighted avg     0.9999    0.9999    0.9999    288388
+
+[[258456     25]
+ [     1  29906]]
+All loops completed

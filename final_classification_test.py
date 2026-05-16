@@ -7,28 +7,26 @@ import time
 
 # Define models
 models = {
-    'Random Forest (Gini)': RandomForestClassifier(criterion='gini', max_depth=29, random_state=42),
+    'Random Forest (Gini)': RandomForestClassifier(criterion='gini', max_depth=26, random_state=42),
 }
 
 selected_feature_cols = [
-    'SrcAddr',   # 0
-    'Sport',     # 1
     'Dport',     # 2
-    # 'DstAddr',   # 3
-    # 'SrcBytes',  # 4
-    # 'TotBytes',  # 5
-    # 'State',     # 6
-    # 'Dur',       # 7
-    # 'tcp',       # 8
-    # 'TotPkts',   # 9
-    # 'Dir',       # 10
-    # 'udp',       # 11
+    'Sport',     # 1
+    'TotBytes',  # 5
+    'SrcBytes',  # 4    
+    'State',     # 6
+    'Dur',       # 7
+    'TotPkts',   # 9
+    'tcp',       # 8
+    'Dir',       # 10
+    'udp',       # 11
+    'igmp',      # 14
     # 'rtp',       # 12
     # 'icmp',      # 13
-    # 'igmp',      # 14
     # 'rtcp',      # 15
     # 'ipx/spx',   # 16
-    # 'ipv6-icmp',  # 17
+    # 'ipv6-icmp', # 17
     # 'arp',       # 18
     # 'pim',       # 19
     # 'rarp',      # 20
@@ -42,24 +40,24 @@ selected_feature_cols = [
     # 'rsvp'       # 28
 ]
 
-train_file_paths = ['Datasets/combined_train.csv']
+train_file_paths = ['dataset-no-ip/combined_train.csv']
 test_file_paths = [
-    'Datasets/CTU-13/test_1.csv',
-    'Datasets/CTU-13/test_2.csv',
-    'Datasets/CTU-13/test_5.csv',
-    'Datasets/CTU-13/test_9.csv',
-    'Datasets/CTU-13/test_13.csv',
-    'Datasets/NCC/test_1.csv',
-    'Datasets/NCC/test_2.csv',
-    'Datasets/NCC/test_5.csv',
-    'Datasets/NCC/test_9.csv',
-    'Datasets/NCC/test_13.csv',
-    'Datasets/NCC-2/test_1.csv',
-    'Datasets/NCC-2/test_2.csv',
-    'Datasets/NCC-2/test_3.csv',
+    'dataset-no-ip/CTU-13/test_1.csv',
+    'dataset-no-ip/CTU-13/test_2.csv',
+    'dataset-no-ip/CTU-13/test_5.csv',
+    'dataset-no-ip/CTU-13/test_9.csv',
+    'dataset-no-ip/CTU-13/test_13.csv',
+    'dataset-no-ip/NCC/test_1.csv',
+    'dataset-no-ip/NCC/test_2.csv',
+    'dataset-no-ip/NCC/test_5.csv',
+    'dataset-no-ip/NCC/test_9.csv',
+    'dataset-no-ip/NCC/test_13.csv',
+    'dataset-no-ip/NCC-2/test_1.csv',
+    'dataset-no-ip/NCC-2/test_2.csv',
+    'dataset-no-ip/NCC-2/test_3.csv',
 ]
 
-log_file = "logs/final_classification_test_result_max_depth_29.log"
+log_file = "logs/final_classification_test_result_max_depth_26_112525.log"
 
 def log_message(message):
     with open(log_file, "a") as f:
@@ -107,7 +105,7 @@ for stage1_name, stage1_model in models.items():
 
     trained_stage1_models[stage1_name] = model
 
-# Loop over test datasets
+# Loop over test dataset-no-ip
 for test_path in test_file_paths:
     log_message(f'Processing dataset: {test_path}')
     df_test = pd.read_csv(test_path)

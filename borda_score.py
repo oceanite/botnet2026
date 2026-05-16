@@ -3,13 +3,13 @@ from collections import defaultdict
 
 # Data ranking dari berbagai metode
 rankings = {
-    'skb_chi2': ['SrcBytes', 'TotBytes', 'SrcAddr', 'DstAddr', 'Sport', 'Dport', 'TotPkts', 'State', 'Dur', 'tcp', 'Dir', 'udp', 'icmp', 'igmp', 'rtp', 'rtcp', 'arp', 'ipv6-icmp', 'ipx/spx', 'ipv6', 'pim', 'udt', 'esp', 'rarp', 'unas', 'llc', 'gre', 'rsvp', 'ipnip'], 
-    'skb_af': ['State', 'tcp', 'udp', 'Dir', 'Sport', 'DstAddr', 'Dport', 'SrcAddr', 'SrcBytes', 'Dur', 'icmp', 'TotBytes', 'TotPkts', 'igmp', 'rtp', 'rtcp', 'arp', 'ipv6-icmp', 'ipx/spx', 'ipv6', 'pim', 'udt', 'esp', 'rarp', 'unas', 'llc', 'gre', 'rsvp', 'ipnip'], 
-    'skb_mi': ['SrcAddr', 'DstAddr', 'Dur', 'TotBytes', 'Dport', 'Sport', 'SrcBytes', 'State', 'TotPkts', 'Dir', 'udp', 'tcp', 'icmp', 'gre', 'llc', 'ipv6-icmp', 'pim', 'rtp', 'rtcp', 'rarp', 'igmp', 'arp', 'rsvp', 'udt', 'esp', 'ipv6', 'unas', 'ipnip', 'ipx/spx'], 
-    'vt': ['TotBytes', 'SrcBytes', 'SrcAddr', 'DstAddr', 'Dport', 'Sport', 'TotPkts', 'Dur', 'State', 'Dir', 'udp', 'tcp', 'icmp', 'igmp', 'rtp', 'rtcp', 'arp', 'ipv6-icmp', 'ipx/spx', 'ipv6', 'pim', 'udt', 'esp', 'rarp', 'unas', 'llc', 'gre', 'rsvp', 'ipnip'], 
-    'be': ['SrcAddr', 'Sport', 'Dport', 'tcp', 'SrcBytes', 'DstAddr', 'TotBytes', 'Dur', 'State', 'TotPkts', 'udp', 'Dir', 'rtp', 'rarp', 'ipx/spx', 'rtcp', 'igmp', 'ipnip', 'unas', 'gre', 'pim', 'ipv6', 'llc', 'esp', 'icmp', 'ipv6-icmp', 'arp', 'rsvp', 'udt'], 
-    'rfe': ['SrcAddr', 'Dport', 'Sport', 'tcp', 'SrcBytes', 'DstAddr', 'TotBytes', 'Dur', 'State', 'TotPkts', 'Dir', 'udp', 'rtp', 'esp', 'rtcp', 'rarp', 'ipx/spx', 'ipnip', 'igmp', 'unas', 'llc', 'gre', 'pim', 'ipv6', 'icmp', 'ipv6-icmp', 'arp', 'udt', 'rsvp'], 
-    'sfm_tb': ['SrcAddr', 'Sport', 'Dport', 'DstAddr', 'State', 'TotBytes', 'SrcBytes', 'Dur', 'TotPkts', 'tcp', 'udp', 'Dir', 'icmp', 'igmp', 'rtp', 'rtcp', 'arp', 'ipv6-icmp', 'ipx/spx', 'esp', 'ipv6', 'pim', 'llc', 'udt', 'unas', 'rarp', 'gre', 'rsvp', 'ipnip'], 
+    'skb_chi2': ['SrcBytes', 'TotBytes', 'Sport', 'Dport', 'TotPkts', 'State', 'Dur', 'tcp', 'Dir', 'udp', 'icmp', 'igmp', 'rtp', 'rtcp', 'arp', 'ipv6-icmp', 'ipx/spx', 'ipv6', 'pim', 'udt', 'esp', 'rarp', 'unas', 'llc', 'gre', 'rsvp', 'ipnip'], 
+    'skb_af': ['State', 'tcp', 'udp', 'Dir', 'Sport', 'Dport', 'SrcBytes', 'Dur', 'icmp', 'TotBytes', 'TotPkts', 'igmp', 'rtp', 'rtcp', 'arp', 'ipv6-icmp', 'ipx/spx', 'ipv6', 'pim', 'udt', 'esp', 'rarp', 'unas', 'llc', 'gre', 'rsvp', 'ipnip'], 
+    'skb_mi': ['Dur', 'TotBytes', 'Dport', 'Sport', 'SrcBytes', 'State', 'TotPkts', 'Dir', 'udp', 'tcp', 'icmp', 'arp', 'rtcp', 'ipv6-icmp', 'rarp', 'pim', 'gre', 'igmp', 'llc', 'ipnip', 'udt', 'rsvp', 'esp', 'ipv6', 'rtp', 'unas', 'ipx/spx'], 
+    'vt': ['TotBytes', 'SrcBytes', 'Dport', 'Sport', 'TotPkts', 'Dur', 'State', 'Dir', 'udp', 'tcp', 'icmp', 'igmp', 'rtp', 'rtcp', 'arp', 'ipv6-icmp', 'ipx/spx', 'ipv6', 'pim', 'udt', 'esp', 'rarp', 'unas', 'llc', 'gre', 'rsvp', 'ipnip'], 
+    'be': ['Dport', 'Sport', 'SrcBytes', 'TotBytes', 'Dur', 'State', 'tcp', 'TotPkts', 'Dir', 'udp', 'rarp', 'ipx/spx', 'rtcp', 'igmp', 'ipnip', 'unas', 'gre', 'pim', 'rtp', 'ipv6', 'llc', 'icmp', 'esp', 'ipv6-icmp', 'arp', 'rsvp', 'udt'], 
+    'rfe': ['TotBytes', 'Dport', 'Sport', 'State', 'SrcBytes', 'Dur', 'tcp', 'TotPkts', 'Dir', 'udp', 'llc', 'rtp', 'ipv6', 'rarp', 'ipx/spx', 'rtcp', 'igmp', 'ipnip', 'unas', 'gre', 'pim', 'esp', 'icmp', 'ipv6-icmp', 'arp', 'udt', 'rsvp'], 
+    'sfm_tb': ['Sport', 'Dport', 'TotBytes', 'SrcBytes', 'Dur', 'State', 'TotPkts', 'tcp', 'udp', 'Dir', 'icmp', 'igmp', 'rtp', 'rtcp', 'arp', 'ipv6-icmp', 'ipx/spx', 'esp', 'pim', 'ipv6', 'udt', 'llc', 'rarp', 'gre', 'unas', 'rsvp', 'ipnip']
 }
 
 # Menghitung skor Borda untuk setiap fitur

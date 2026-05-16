@@ -17,45 +17,42 @@ models = {
     'KNN (k=5)': KNeighborsClassifier(),
     'Gradient Boosting': GradientBoostingClassifier(random_state=42),
     # 'SVM': svm.SVC(),
-    'Logistic Regression': LogisticRegression(random_state=42),
+    'Logistic Regression': LogisticRegression(random_state=42, max_iter=5000),
 }
 
 feature_cols = [
-    # 'SrcAddr',   # 0
-    # 'Sport',     # 1
-    # 'Dport',     # 2
-    # 'DstAddr',   # 3
-    # 'SrcBytes',  # 4
-    # 'TotBytes',  # 5
-    # 'State',     # 6
-    # 'Dur',       # 7
-    # 'tcp',       # 8
-    # 'TotPkts',   # 9
-    # 'Dir',       # 10
-    # 'udp',       # 11
-    # 'rtp',       # 12
-    # 'icmp',      # 13
-    # 'igmp',      # 14
-    'rtcp',      # 15
-    'ipx/spx',   # 16
-    'ipv6-icmp', # 17
-    'arp',       # 18
-    'pim',       # 19
-    'rarp',      # 20
-    'esp',       # 21
-    'ipv6',      # 22
-    'llc',       # 23
-    'gre',       # 24
-    'unas',      # 25
-    'udt',       # 26
-    'ipnip',     # 27
-    'rsvp'       # 28
+    # 'Dport',
+    # 'Sport',
+    # 'TotBytes',
+    # 'SrcBytes',
+    # 'State',
+    # 'Dur',
+    # 'TotPkts',
+    # 'tcp',
+    # 'Dir',
+    # 'udp',
+    # 'igmp',
+    # 'icmp',
+    # 'rtcp',
+    # 'rtp',
+    'arp',
+    'ipx/spx',
+    'ipv6-icmp',
+    'rarp',
+    'ipv6',
+    'pim',
+    'llc',
+    'esp',
+    'gre',
+    'udt',
+    'unas',
+    'ipnip',
+    'rsvp'
 ]
 
 
-train_file_paths = ['Datasets/train-train.csv']
-test_file_paths = ['Datasets/train-test.csv']
-
+train_file_paths = ['train-train.csv']
+test_file_paths = ['train-test.csv']
 log_file = "logs/classification_results.log"
 
 def log_message(message):

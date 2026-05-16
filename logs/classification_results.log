@@ -1,1608 +1,222 @@
-Processing dataset: ../[2] New/dataset/train-train.csv
+Processing dataset: train-train.csv
 --- Stage 1 with Decision Tree (Gini) ---
-Training Time: 116.18426 seconds
-Tree Depth: 33
-Accuracy: 0.9998
-Precision: 0.9998
-Recall: 0.9998
-F1 Score: 0.9998
-F2 Score: 0.9998
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9999    0.9999   6148305
-           1     0.9979    0.9987    0.9983    293326
-
-    accuracy                         0.9998   6441631
-   macro avg     0.9989    0.9993    0.9991   6441631
-weighted avg     0.9998    0.9998    0.9998   6441631
-
-Confusion Matrix:
-[[6147702     603]
- [    388  292938]]
-
------- Stage 2 with Decision Tree (Gini) ------
-Training Time: 1.81970 seconds
-Tree Depth (Stage 2): 15
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9999    0.9999    263629
-           1     0.9990    0.9997    0.9994     29912
-
-    accuracy                         0.9999    293541
-   macro avg     0.9995    0.9998    0.9996    293541
-weighted avg     0.9999    0.9999    0.9999    293541
-
-Confusion Matrix:
-[[263599     30]
- [     8  29904]]
-
-Combined Classification Report:
-Accuracy: 0.9998
-Precision: 0.9998
-Recall: 0.9998
-F1 Score: 0.9998
-F2 Score: 0.9998
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9999    0.9999   6148305
-           1     0.9978    0.9986    0.9982    263382
-           2     0.9990    0.9987    0.9988     29944
-
-    accuracy                         0.9998   6441631
-   macro avg     0.9989    0.9991    0.9990   6441631
-weighted avg     0.9998    0.9998    0.9998   6441631
-
-Confusion Matrix:
-[[6147702     579      24]
- [    356  263020       6]
- [     32       8   29904]]
-
------- Stage 2 with Random Forest (Gini) ------
-Training Time: 30.78183 seconds
-Random Forest Depths (Stage 2) -> Avg: 23.16, Max: 32, Min: 19
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9999    0.9999    263629
-           1     0.9991    0.9999    0.9995     29912
-
-    accuracy                         0.9999    293541
-   macro avg     0.9995    0.9999    0.9997    293541
-weighted avg     0.9999    0.9999    0.9999    293541
-
-Confusion Matrix:
-[[263601     28]
- [     3  29909]]
-
-Combined Classification Report:
-Accuracy: 0.9998
-Precision: 0.9998
-Recall: 0.9998
-F1 Score: 0.9998
-F2 Score: 0.9998
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9999    0.9999   6148305
-           1     0.9978    0.9986    0.9982    263382
-           2     0.9991    0.9988    0.9989     29944
-
-    accuracy                         0.9998   6441631
-   macro avg     0.9989    0.9991    0.9990   6441631
-weighted avg     0.9998    0.9998    0.9998   6441631
-
-Confusion Matrix:
-[[6147702     578      25]
- [    356  263023       3]
- [     32       3   29909]]
-
------- Stage 2 with Naive Bayes ------
-Training Time: 0.14629 seconds
-Accuracy: 0.3420
-Precision: 0.9058
-Recall: 0.3420
-F1 Score: 0.4041
-F2 Score: 0.3268
-
-              precision    recall  f1-score   support
-
-           0     0.9936    0.2691    0.4235    263629
-           1     0.1326    0.9846    0.2337     29912
-
-    accuracy                         0.3420    293541
-   macro avg     0.5631    0.6269    0.3286    293541
-weighted avg     0.9058    0.3420    0.4041    293541
-
-Confusion Matrix:
-[[ 70939 192690]
- [   460  29452]]
-
-Combined Classification Report:
-Accuracy: 0.9699
-Precision: 0.9956
-Recall: 0.9699
-F1 Score: 0.9728
-F2 Score: 0.9693
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9999    0.9999   6148305
-           1     0.9925    0.2691    0.4234    263382
-           2     0.1326    0.9836    0.2337     29944
-
-    accuracy                         0.9699   6441631
-   macro avg     0.7084    0.7508    0.5523   6441631
-weighted avg     0.9956    0.9699    0.9728   6441631
-
-Confusion Matrix:
-[[6147702      72     531]
- [    356   70867  192159]
- [     32     460   29452]]
-
------- Stage 2 with KNN (k=5) ------
-Training Time: 1.97829 seconds
-Accuracy: 0.9994
-Precision: 0.9994
-Recall: 0.9994
-F1 Score: 0.9994
-F2 Score: 0.9994
-
-              precision    recall  f1-score   support
-
-           0     0.9998    0.9995    0.9997    263629
-           1     0.9960    0.9983    0.9971     29912
-
-    accuracy                         0.9994    293541
-   macro avg     0.9979    0.9989    0.9984    293541
-weighted avg     0.9994    0.9994    0.9994    293541
-
-Confusion Matrix:
-[[263509    120]
- [    51  29861]]
-
-Combined Classification Report:
-Accuracy: 0.9998
-Precision: 0.9998
-Recall: 0.9998
-F1 Score: 0.9998
-F2 Score: 0.9998
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9999    0.9999   6148305
-           1     0.9978    0.9984    0.9981    263382
-           2     0.9960    0.9972    0.9966     29944
-
-    accuracy                         0.9998   6441631
-   macro avg     0.9979    0.9985    0.9982   6441631
-weighted avg     0.9998    0.9998    0.9998   6441631
-
-Confusion Matrix:
-[[6147702     540      63]
- [    356  262969      57]
- [     32      51   29861]]
-
------- Stage 2 with Gradient Boosting ------
-Training Time: 69.75049 seconds
-Accuracy: 0.9969
-Precision: 0.9969
-Recall: 0.9969
-F1 Score: 0.9969
-F2 Score: 0.9969
-
-              precision    recall  f1-score   support
-
-           0     0.9978    0.9987    0.9983    263629
-           1     0.9883    0.9810    0.9846     29912
-
-    accuracy                         0.9969    293541
-   macro avg     0.9931    0.9898    0.9915    293541
-weighted avg     0.9969    0.9969    0.9969    293541
-
-Confusion Matrix:
-[[263283    346]
- [   569  29343]]
-
-Combined Classification Report:
-Accuracy: 0.9997
-Precision: 0.9997
-Recall: 0.9997
-F1 Score: 0.9997
-F2 Score: 0.9997
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9999    0.9999   6148305
-           1     0.9957    0.9974    0.9966    263382
-           2     0.9883    0.9799    0.9841     29944
-
-    accuracy                         0.9997   6441631
-   macro avg     0.9946    0.9924    0.9935   6441631
-weighted avg     0.9997    0.9997    0.9997   6441631
-
-Confusion Matrix:
-[[6147702     575      28]
- [    356  262708     318]
- [     32     569   29343]]
-
------- Stage 2 with Logistic Regression ------
-Training Time: 2.98180 seconds
-Accuracy: 0.9272
-Precision: 0.9230
-Recall: 0.9272
-F1 Score: 0.9246
-F2 Score: 0.9261
-
-              precision    recall  f1-score   support
-
-           0     0.9520    0.9677    0.9598    263629
-           1     0.6669    0.5701    0.6147     29912
-
-    accuracy                         0.9272    293541
-   macro avg     0.8094    0.7689    0.7873    293541
-weighted avg     0.9230    0.9272    0.9246    293541
-
-Confusion Matrix:
-[[255110   8519]
- [ 12858  17054]]
-
-Combined Classification Report:
-Accuracy: 0.9965
-Precision: 0.9963
-Recall: 0.9965
-F1 Score: 0.9964
-F2 Score: 0.9965
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9999    0.9999   6148305
-           1     0.9501    0.9666    0.9583    263382
-           2     0.6669    0.5695    0.6144     29944
-
-    accuracy                         0.9965   6441631
-   macro avg     0.8723    0.8453    0.8575   6441631
-weighted avg     0.9963    0.9965    0.9964   6441631
-
-Confusion Matrix:
-[[6147702     524      79]
- [    356  254586    8440]
- [     32   12858   17054]]
-
---- Stage 1 with Random Forest (Gini) ---
-Training Time: 1905.38074 seconds
-Random Forest Depths -> Avg: 40.07, Max: 46, Min: 35
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
-
-              precision    recall  f1-score   support
-
-           0     0.9999    1.0000    1.0000   6148305
-           1     0.9998    0.9984    0.9991    293326
-
-    accuracy                         0.9999   6441631
-   macro avg     0.9999    0.9992    0.9995   6441631
-weighted avg     0.9999    0.9999    0.9999   6441631
-
-Confusion Matrix:
-[[6148253      52]
- [    481  292845]]
-
------- Stage 2 with Decision Tree (Gini) ------
-Training Time: 1.75780 seconds
-Tree Depth (Stage 2): 15
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9999    1.0000    262972
-           1     0.9995    0.9997    0.9996     29925
-
-    accuracy                         0.9999    292897
-   macro avg     0.9997    0.9998    0.9998    292897
-weighted avg     0.9999    0.9999    0.9999    292897
-
-Confusion Matrix:
-[[262956     16]
- [     9  29916]]
-
-Combined Classification Report:
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
-
-              precision    recall  f1-score   support
-
-           0     0.9999    1.0000    1.0000   6148305
-           1     0.9998    0.9982    0.9990    263382
-           2     0.9995    0.9991    0.9993     29944
-
-    accuracy                         0.9999   6441631
-   macro avg     0.9997    0.9991    0.9994   6441631
-weighted avg     0.9999    0.9999    0.9999   6441631
-
-Confusion Matrix:
-[[6148253      42      10]
- [    462  262914       6]
- [     19       9   29916]]
-
------- Stage 2 with Random Forest (Gini) ------
-Training Time: 29.85760 seconds
-Random Forest Depths (Stage 2) -> Avg: 23.16, Max: 32, Min: 19
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9999    1.0000    262972
-           1     0.9995    0.9999    0.9997     29925
-
-    accuracy                         0.9999    292897
-   macro avg     0.9998    0.9999    0.9999    292897
-weighted avg     0.9999    0.9999    0.9999    292897
-
-Confusion Matrix:
-[[262958     14]
- [     2  29923]]
-
-Combined Classification Report:
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
-
-              precision    recall  f1-score   support
-
-           0     0.9999    1.0000    1.0000   6148305
-           1     0.9998    0.9982    0.9990    263382
-           2     0.9995    0.9993    0.9994     29944
-
-    accuracy                         0.9999   6441631
-   macro avg     0.9998    0.9992    0.9995   6441631
-weighted avg     0.9999    0.9999    0.9999   6441631
-
-Confusion Matrix:
-[[6148253      41      11]
- [    462  262917       3]
- [     19       2   29923]]
-
------- Stage 2 with Naive Bayes ------
-Training Time: 0.14421 seconds
-Accuracy: 0.3423
-Precision: 0.9057
-Recall: 0.3423
-F1 Score: 0.4043
-F2 Score: 0.3271
-
-              precision    recall  f1-score   support
-
-           0     0.9936    0.2692    0.4237    262972
-           1     0.1330    0.9847    0.2343     29925
-
-    accuracy                         0.3423    292897
-   macro avg     0.5633    0.6270    0.3290    292897
-weighted avg     0.9057    0.3423    0.4043    292897
-
-Confusion Matrix:
-[[ 70803 192169]
- [   457  29468]]
-
-Combined Classification Report:
-Accuracy: 0.9700
-Precision: 0.9956
-Recall: 0.9700
-F1 Score: 0.9728
-F2 Score: 0.9693
-
-              precision    recall  f1-score   support
-
-           0     0.9999    1.0000    1.0000   6148305
-           1     0.9935    0.2688    0.4231    263382
-           2     0.1330    0.9841    0.2343     29944
-
-    accuracy                         0.9700   6441631
-   macro avg     0.7088    0.7510    0.5525   6441631
-weighted avg     0.9956    0.9700    0.9728   6441631
-
-Confusion Matrix:
-[[6148253       3      49]
- [    462   70800  192120]
- [     19     457   29468]]
-
------- Stage 2 with KNN (k=5) ------
-Training Time: 1.96799 seconds
-Accuracy: 0.9996
-Precision: 0.9996
-Recall: 0.9996
-F1 Score: 0.9996
-F2 Score: 0.9996
-
-              precision    recall  f1-score   support
-
-           0     0.9998    0.9997    0.9998    262972
-           1     0.9977    0.9986    0.9981     29925
-
-    accuracy                         0.9996    292897
-   macro avg     0.9988    0.9992    0.9990    292897
-weighted avg     0.9996    0.9996    0.9996    292897
-
-Confusion Matrix:
-[[262903     69]
- [    43  29882]]
-
-Combined Classification Report:
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
-
-              precision    recall  f1-score   support
-
-           0     0.9999    1.0000    1.0000   6148305
-           1     0.9997    0.9980    0.9989    263382
-           2     0.9977    0.9979    0.9978     29944
-
-    accuracy                         0.9999   6441631
-   macro avg     0.9991    0.9987    0.9989   6441631
-weighted avg     0.9999    0.9999    0.9999   6441631
-
-Confusion Matrix:
-[[6148253      39      13]
- [    462  262864      56]
- [     19      43   29882]]
-
------- Stage 2 with Gradient Boosting ------
-Training Time: 69.44947 seconds
-Accuracy: 0.9969
-Precision: 0.9969
-Recall: 0.9969
-F1 Score: 0.9969
-F2 Score: 0.9969
-
-              precision    recall  f1-score   support
-
-           0     0.9979    0.9987    0.9983    262972
-           1     0.9888    0.9812    0.9850     29925
-
-    accuracy                         0.9969    292897
-   macro avg     0.9933    0.9900    0.9917    292897
-weighted avg     0.9969    0.9969    0.9969    292897
-
-Confusion Matrix:
-[[262640    332]
- [   562  29363]]
-
-Combined Classification Report:
-Accuracy: 0.9998
-Precision: 0.9998
-Recall: 0.9998
-F1 Score: 0.9998
-F2 Score: 0.9998
-
-              precision    recall  f1-score   support
-
-           0     0.9999    1.0000    1.0000   6148305
-           1     0.9977    0.9970    0.9974    263382
-           2     0.9888    0.9806    0.9847     29944
-
-    accuracy                         0.9998   6441631
-   macro avg     0.9955    0.9925    0.9940   6441631
-weighted avg     0.9998    0.9998    0.9998   6441631
-
-Confusion Matrix:
-[[6148253      39      13]
- [    462  262601     319]
- [     19     562   29363]]
-
------- Stage 2 with Logistic Regression ------
-Training Time: 2.99564 seconds
-Accuracy: 0.9272
-Precision: 0.9229
-Recall: 0.9272
-F1 Score: 0.9246
-F2 Score: 0.9261
-
-              precision    recall  f1-score   support
-
-           0     0.9519    0.9678    0.9598    262972
-           1     0.6686    0.5701    0.6154     29925
-
-    accuracy                         0.9272    292897
-   macro avg     0.8102    0.7690    0.7876    292897
-weighted avg     0.9229    0.9272    0.9246    292897
-
-Confusion Matrix:
-[[254514   8458]
- [ 12864  17061]]
-
-Combined Classification Report:
-Accuracy: 0.9966
-Precision: 0.9964
-Recall: 0.9966
-F1 Score: 0.9965
-F2 Score: 0.9966
-
-              precision    recall  f1-score   support
-
-           0     0.9999    1.0000    1.0000   6148305
-           1     0.9517    0.9662    0.9589    263382
-           2     0.6686    0.5698    0.6152     29944
-
-    accuracy                         0.9966   6441631
-   macro avg     0.8734    0.8453    0.8580   6441631
-weighted avg     0.9964    0.9966    0.9965   6441631
-
-Confusion Matrix:
-[[6148253      41      11]
- [    462  254473    8447]
- [     19   12864   17061]]
-
---- Stage 1 with Naive Bayes ---
-Training Time: 3.20446 seconds
-Accuracy: 0.9400
-Precision: 0.9259
-Recall: 0.9400
-F1 Score: 0.9323
-F2 Score: 0.9368
-
-              precision    recall  f1-score   support
-
-           0     0.9593    0.9787    0.9689   6148305
-           1     0.2248    0.1297    0.1645    293326
-
-    accuracy                         0.9400   6441631
-   macro avg     0.5920    0.5542    0.5667   6441631
-weighted avg     0.9259    0.9400    0.9323   6441631
-
-Confusion Matrix:
-[[6017065  131240]
- [ 255278   38048]]
-
------- Stage 2 with Decision Tree (Gini) ------
-Training Time: 1.78356 seconds
-Tree Depth (Stage 2): 15
-Accuracy: 0.9853
-Precision: 0.9906
-Recall: 0.9853
-F1 Score: 0.9868
-F2 Score: 0.9855
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9849    0.9924    164844
-           1     0.6408    1.0000    0.7811      4444
-
-    accuracy                         0.9853    169288
-   macro avg     0.8204    0.9924    0.8867    169288
-weighted avg     0.9906    0.9853    0.9868    169288
-
-Confusion Matrix:
-[[162353   2491]
- [     0   4444]]
-
-Combined Classification Report:
-Accuracy: 0.9400
-Precision: 0.9271
-Recall: 0.9400
-F1 Score: 0.9323
-F2 Score: 0.9368
-
-              precision    recall  f1-score   support
-
-           0     0.9593    0.9787    0.9689   6148305
-           1     0.2070    0.1276    0.1579    263382
-           2     0.6408    0.1484    0.2410     29944
-
-    accuracy                         0.9400   6441631
-   macro avg     0.6024    0.4182    0.4559   6441631
-weighted avg     0.9271    0.9400    0.9323   6441631
-
-Confusion Matrix:
-[[6017065  128749    2491]
- [ 229778   33604       0]
- [  25500       0    4444]]
-
------- Stage 2 with Random Forest (Gini) ------
-Training Time: 30.17026 seconds
-Random Forest Depths (Stage 2) -> Avg: 23.16, Max: 32, Min: 19
-Accuracy: 0.9980
-Precision: 0.9982
-Recall: 0.9980
-F1 Score: 0.9981
-F2 Score: 0.9980
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9980    0.9990    164844
-           1     0.9297    1.0000    0.9636      4444
-
-    accuracy                         0.9980    169288
-   macro avg     0.9649    0.9990    0.9813    169288
-weighted avg     0.9982    0.9980    0.9981    169288
-
-Confusion Matrix:
-[[164508    336]
- [     0   4444]]
-
-Combined Classification Report:
-Accuracy: 0.9400
-Precision: 0.9283
-Recall: 0.9400
-F1 Score: 0.9324
-F2 Score: 0.9368
-
-              precision    recall  f1-score   support
-
-           0     0.9593    0.9787    0.9689   6148305
-           1     0.2043    0.1276    0.1571    263382
-           2     0.9297    0.1484    0.2560     29944
-
-    accuracy                         0.9400   6441631
-   macro avg     0.6978    0.4182    0.4606   6441631
-weighted avg     0.9283    0.9400    0.9324   6441631
-
-Confusion Matrix:
-[[6017065  130904     336]
- [ 229778   33604       0]
- [  25500       0    4444]]
-
------- Stage 2 with Naive Bayes ------
-Training Time: 0.14744 seconds
-Accuracy: 0.3242
-Precision: 0.9736
-Recall: 0.3242
-F1 Score: 0.4585
-F2 Score: 0.3506
-
-              precision    recall  f1-score   support
-
-           0     0.9989    0.3064    0.4689    164844
-           1     0.0370    0.9874    0.0712      4444
-
-    accuracy                         0.3242    169288
-   macro avg     0.5179    0.6469    0.2701    169288
-weighted avg     0.9736    0.3242    0.4585    169288
-
-Confusion Matrix:
-[[ 50500 114344]
- [    56   4388]]
-
-Combined Classification Report:
-Accuracy: 0.9368
-Precision: 0.9263
-Recall: 0.9368
-F1 Score: 0.9284
-F2 Score: 0.9332
-
-              precision    recall  f1-score   support
-
-           0     0.9593    0.9787    0.9689   6148305
-           1     0.2581    0.0495    0.0831    263382
-           2     0.0370    0.1465    0.0590     29944
-
-    accuracy                         0.9368   6441631
-   macro avg     0.4181    0.3916    0.3703   6441631
-weighted avg     0.9263    0.9368    0.9284   6441631
-
-Confusion Matrix:
-[[6017065   37452   93788]
- [ 229778   13048   20556]
- [  25500      56    4388]]
-
------- Stage 2 with KNN (k=5) ------
-Training Time: 1.95405 seconds
-Accuracy: 0.8747
-Precision: 0.9783
-Recall: 0.8747
-F1 Score: 0.9146
-F2 Score: 0.8843
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.8714    0.9313    164844
-           1     0.1732    0.9998    0.2953      4444
-
-    accuracy                         0.8747    169288
-   macro avg     0.5866    0.9356    0.6133    169288
-weighted avg     0.9783    0.8747    0.9146    169288
-
-Confusion Matrix:
-[[143641  21203]
- [     1   4443]]
-
-Combined Classification Report:
-Accuracy: 0.9400
-Precision: 0.9260
-Recall: 0.9400
-F1 Score: 0.9323
-F2 Score: 0.9368
-
-              precision    recall  f1-score   support
-
-           0     0.9593    0.9787    0.9689   6148305
-           1     0.2339    0.1276    0.1651    263382
-           2     0.1732    0.1484    0.1598     29944
-
-    accuracy                         0.9400   6441631
-   macro avg     0.4555    0.4182    0.4313   6441631
-weighted avg     0.9260    0.9400    0.9323   6441631
-
-Confusion Matrix:
-[[6017065  110043   21197]
- [ 229778   33598       6]
- [  25500       1    4443]]
-
------- Stage 2 with Gradient Boosting ------
-Training Time: 69.66773 seconds
-Accuracy: 0.9785
-Precision: 0.9876
-Recall: 0.9785
-F1 Score: 0.9814
-F2 Score: 0.9790
-
-              precision    recall  f1-score   support
-
-           0     0.9994    0.9785    0.9888    164844
-           1     0.5508    0.9784    0.7048      4444
-
-    accuracy                         0.9785    169288
-   macro avg     0.7751    0.9784    0.8468    169288
-weighted avg     0.9876    0.9785    0.9814    169288
-
-Confusion Matrix:
-[[161298   3546]
- [    96   4348]]
-
-Combined Classification Report:
-Accuracy: 0.9400
-Precision: 0.9267
-Recall: 0.9400
-F1 Score: 0.9323
-F2 Score: 0.9368
-
-              precision    recall  f1-score   support
-
-           0     0.9593    0.9787    0.9689   6148305
-           1     0.2082    0.1276    0.1582    263382
-           2     0.5508    0.1452    0.2298     29944
-
-    accuracy                         0.9400   6441631
-   macro avg     0.5728    0.4171    0.4523   6441631
-weighted avg     0.9267    0.9400    0.9323   6441631
-
-Confusion Matrix:
-[[6017065  127694    3546]
- [ 229778   33604       0]
- [  25500      96    4348]]
-
------- Stage 2 with Logistic Regression ------
-Training Time: 2.94796 seconds
-Accuracy: 0.7918
-Precision: 0.9604
-Recall: 0.7918
-F1 Score: 0.8619
-F2 Score: 0.8141
-
-              precision    recall  f1-score   support
-
-           0     0.9845    0.7987    0.8819    164844
-           1     0.0667    0.5333    0.1185      4444
-
-    accuracy                         0.7918    169288
-   macro avg     0.5256    0.6660    0.5002    169288
-weighted avg     0.9604    0.7918    0.8619    169288
-
-Confusion Matrix:
-[[131669  33175]
- [  2074   2370]]
-
-Combined Classification Report:
-Accuracy: 0.9395
-Precision: 0.9259
-Recall: 0.9395
-F1 Score: 0.9318
-F2 Score: 0.9363
-
-              precision    recall  f1-score   support
-
-           0     0.9593    0.9787    0.9689   6148305
-           1     0.2434    0.1236    0.1640    263382
-           2     0.0667    0.0791    0.0724     29944
-
-    accuracy                         0.9395   6441631
-   macro avg     0.4231    0.3938    0.4017   6441631
-weighted avg     0.9259    0.9395    0.9318   6441631
-
-Confusion Matrix:
-[[6017065   99110   32130]
- [ 229778   32559    1045]
- [  25500    2074    2370]]
-
---- Stage 1 with KNN (k=5) ---
-Training Time: 76.05623 seconds
-Accuracy: 0.9959
-Precision: 0.9959
-Recall: 0.9959
-F1 Score: 0.9959
-F2 Score: 0.9959
-
-              precision    recall  f1-score   support
-
-           0     0.9981    0.9975    0.9978   6148305
-           1     0.9487    0.9610    0.9548    293326
-
-    accuracy                         0.9959   6441631
-   macro avg     0.9734    0.9793    0.9763   6441631
-weighted avg     0.9959    0.9959    0.9959   6441631
-
-Confusion Matrix:
-[[6133048   15257]
- [  11444  281882]]
-
------- Stage 2 with Decision Tree (Gini) ------
-Training Time: 1.81694 seconds
-Tree Depth (Stage 2): 15
-Accuracy: 0.9993
-Precision: 0.9993
-Recall: 0.9993
-F1 Score: 0.9993
-F2 Score: 0.9993
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9992    0.9996    268160
-           1     0.9929    0.9998    0.9964     28979
-
-    accuracy                         0.9993    297139
-   macro avg     0.9965    0.9995    0.9980    297139
-weighted avg     0.9993    0.9993    0.9993    297139
-
-Confusion Matrix:
-[[267954    206]
- [     6  28973]]
-
-Combined Classification Report:
-Accuracy: 0.9959
-Precision: 0.9959
-Recall: 0.9959
-F1 Score: 0.9959
-F2 Score: 0.9959
-
-              precision    recall  f1-score   support
-
-           0     0.9981    0.9975    0.9978   6148305
-           1     0.9438    0.9602    0.9519    263382
-           2     0.9929    0.9676    0.9801     29944
-
-    accuracy                         0.9959   6441631
-   macro avg     0.9783    0.9751    0.9766   6441631
-weighted avg     0.9959    0.9959    0.9959   6441631
-
-Confusion Matrix:
-[[6133048   15054     203]
- [  10479  252900       3]
- [    965       6   28973]]
-
------- Stage 2 with Random Forest (Gini) ------
-Training Time: 30.26414 seconds
-Random Forest Depths (Stage 2) -> Avg: 23.16, Max: 32, Min: 19
-Accuracy: 0.9998
-Precision: 0.9998
-Recall: 0.9998
-F1 Score: 0.9998
-F2 Score: 0.9998
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9998    0.9999    268160
-           1     0.9981    1.0000    0.9991     28979
-
-    accuracy                         0.9998    297139
-   macro avg     0.9991    0.9999    0.9995    297139
-weighted avg     0.9998    0.9998    0.9998    297139
-
-Confusion Matrix:
-[[268105     55]
- [     0  28979]]
-
-Combined Classification Report:
-Accuracy: 0.9959
-Precision: 0.9959
-Recall: 0.9959
-F1 Score: 0.9959
-F2 Score: 0.9959
-
-              precision    recall  f1-score   support
-
-           0     0.9981    0.9975    0.9978   6148305
-           1     0.9433    0.9602    0.9517    263382
-           2     0.9981    0.9678    0.9827     29944
-
-    accuracy                         0.9959   6441631
-   macro avg     0.9798    0.9752    0.9774   6441631
-weighted avg     0.9959    0.9959    0.9959   6441631
-
-Confusion Matrix:
-[[6133048   15203      54]
- [  10479  252902       1]
- [    965       0   28979]]
-
------- Stage 2 with Naive Bayes ------
-Training Time: 0.13842 seconds
-Accuracy: 0.3387
-Precision: 0.9091
-Recall: 0.3387
-F1 Score: 0.4040
-F2 Score: 0.3250
-
-              precision    recall  f1-score   support
-
-           0     0.9937    0.2689    0.4233    268160
-           1     0.1270    0.9841    0.2250     28979
-
-    accuracy                         0.3387    297139
-   macro avg     0.5603    0.6265    0.3241    297139
-weighted avg     0.9091    0.3387    0.4040    297139
-
-Confusion Matrix:
-[[ 72121 196039]
- [   460  28519]]
-
-Combined Classification Report:
-Accuracy: 0.9673
-Precision: 0.9926
-Recall: 0.9673
-F1 Score: 0.9704
-F2 Score: 0.9668
-
-              precision    recall  f1-score   support
-
-           0     0.9981    0.9975    0.9978   6148305
-           1     0.9606    0.2647    0.4151    263382
-           2     0.1270    0.9524    0.2241     29944
-
-    accuracy                         0.9673   6441631
-   macro avg     0.6952    0.7382    0.5457   6441631
-weighted avg     0.9926    0.9673    0.9704   6441631
-
-Confusion Matrix:
-[[6133048    2399   12858]
- [  10479   69722  183181]
- [    965     460   28519]]
-
------- Stage 2 with KNN (k=5) ------
-Training Time: 2.02534 seconds
-Accuracy: 0.9938
-Precision: 0.9941
-Recall: 0.9938
-F1 Score: 0.9938
-F2 Score: 0.9938
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9931    0.9965    268160
-           1     0.9403    0.9993    0.9689     28979
-
-    accuracy                         0.9938    297139
-   macro avg     0.9701    0.9962    0.9827    297139
-weighted avg     0.9941    0.9938    0.9938    297139
-
-Confusion Matrix:
-[[266323   1837]
- [    20  28959]]
-
-Combined Classification Report:
-Accuracy: 0.9958
-Precision: 0.9959
-Recall: 0.9958
-F1 Score: 0.9959
-F2 Score: 0.9959
-
-              precision    recall  f1-score   support
-
-           0     0.9981    0.9975    0.9978   6148305
-           1     0.9495    0.9602    0.9548    263382
-           2     0.9403    0.9671    0.9535     29944
-
-    accuracy                         0.9958   6441631
-   macro avg     0.9627    0.9749    0.9687   6441631
-weighted avg     0.9959    0.9958    0.9959   6441631
-
-Confusion Matrix:
-[[6133048   13434    1823]
- [  10479  252889      14]
- [    965      20   28959]]
-
------- Stage 2 with Gradient Boosting ------
-Training Time: 69.89525 seconds
-Accuracy: 0.9971
-Precision: 0.9971
-Recall: 0.9971
-F1 Score: 0.9971
-F2 Score: 0.9971
-
-              precision    recall  f1-score   support
-
-           0     0.9980    0.9988    0.9984    268160
-           1     0.9889    0.9813    0.9851     28979
-
-    accuracy                         0.9971    297139
-   macro avg     0.9935    0.9901    0.9918    297139
-weighted avg     0.9971    0.9971    0.9971    297139
-
-Confusion Matrix:
-[[267842    318]
- [   542  28437]]
-
-Combined Classification Report:
-Accuracy: 0.9957
-Precision: 0.9958
-Recall: 0.9957
-F1 Score: 0.9957
-F2 Score: 0.9957
-
-              precision    recall  f1-score   support
-
-           0     0.9981    0.9975    0.9978   6148305
-           1     0.9413    0.9592    0.9502    263382
-           2     0.9889    0.9497    0.9689     29944
-
-    accuracy                         0.9957   6441631
-   macro avg     0.9761    0.9688    0.9723   6441631
-weighted avg     0.9958    0.9957    0.9957   6441631
-
-Confusion Matrix:
-[[6133048   15205      52]
- [  10479  252637     266]
- [    965     542   28437]]
-
------- Stage 2 with Logistic Regression ------
-Training Time: 3.21317 seconds
-Accuracy: 0.9278
-Precision: 0.9243
-Recall: 0.9278
-F1 Score: 0.9258
-F2 Score: 0.9269
-
-              precision    recall  f1-score   support
-
-           0     0.9543    0.9663    0.9602    268160
-           1     0.6468    0.5715    0.6068     28979
-
-    accuracy                         0.9278    297139
-   macro avg     0.8005    0.7689    0.7835    297139
-weighted avg     0.9243    0.9278    0.9258    297139
-
-Confusion Matrix:
-[[259116   9044]
- [ 12417  16562]]
-
-Combined Classification Report:
-Accuracy: 0.9927
-Precision: 0.9925
-Recall: 0.9927
-F1 Score: 0.9926
-F2 Score: 0.9926
-
-              precision    recall  f1-score   support
-
-           0     0.9981    0.9975    0.9978   6148305
-           1     0.9014    0.9293    0.9151    263382
-           2     0.6468    0.5531    0.5963     29944
-
-    accuracy                         0.9927   6441631
-   macro avg     0.8488    0.8266    0.8364   6441631
-weighted avg     0.9925    0.9927    0.9926   6441631
-
-Confusion Matrix:
-[[6133048   14354     903]
- [  10479  244762    8141]
- [    965   12417   16562]]
-
---- Stage 1 with Gradient Boosting ---
-Training Time: 2777.48179 seconds
-Accuracy: 0.9901
-Precision: 0.9901
-Recall: 0.9901
-F1 Score: 0.9897
-F2 Score: 0.9899
-
-              precision    recall  f1-score   support
-
-           0     0.9905    0.9993    0.9949   6148305
-           1     0.9808    0.7991    0.8807    293326
-
-    accuracy                         0.9901   6441631
-   macro avg     0.9857    0.8992    0.9378   6441631
-weighted avg     0.9901    0.9901    0.9897   6441631
-
-Confusion Matrix:
-[[6143726    4579]
- [  58915  234411]]
-
------- Stage 2 with Decision Tree (Gini) ------
-Training Time: 1.83172 seconds
-Tree Depth (Stage 2): 15
-Accuracy: 0.9995
-Precision: 0.9995
-Recall: 0.9995
-F1 Score: 0.9995
-F2 Score: 0.9995
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9995    0.9997    213678
-           1     0.9954    0.9996    0.9975     25312
-
-    accuracy                         0.9995    238990
-   macro avg     0.9977    0.9996    0.9986    238990
-weighted avg     0.9995    0.9995    0.9995    238990
-
-Confusion Matrix:
-[[213562    116]
- [     9  25303]]
-
-Combined Classification Report:
-Accuracy: 0.9901
-Precision: 0.9901
-Recall: 0.9901
-F1 Score: 0.9897
-F2 Score: 0.9899
-
-              precision    recall  f1-score   support
-
-           0     0.9905    0.9993    0.9949   6148305
-           1     0.9790    0.7939    0.8768    263382
-           2     0.9954    0.8450    0.9141     29944
-
-    accuracy                         0.9901   6441631
-   macro avg     0.9883    0.8794    0.9286   6441631
-weighted avg     0.9901    0.9901    0.9897   6441631
-
-Confusion Matrix:
-[[6143726    4466     113]
- [  54283  209096       3]
- [   4632       9   25303]]
-
------- Stage 2 with Random Forest (Gini) ------
-Training Time: 29.96604 seconds
-Random Forest Depths (Stage 2) -> Avg: 23.16, Max: 32, Min: 19
-Accuracy: 0.9996
-Precision: 0.9996
-Recall: 0.9996
-F1 Score: 0.9996
-F2 Score: 0.9996
-
-              precision    recall  f1-score   support
-
-           0     1.0000    0.9995    0.9997    213678
-           1     0.9959    0.9999    0.9979     25312
-
-    accuracy                         0.9996    238990
-   macro avg     0.9979    0.9997    0.9988    238990
-weighted avg     0.9996    0.9996    0.9996    238990
-
-Confusion Matrix:
-[[213573    105]
- [     2  25310]]
-
-Combined Classification Report:
-Accuracy: 0.9901
-Precision: 0.9901
-Recall: 0.9901
-F1 Score: 0.9897
-F2 Score: 0.9899
-
-              precision    recall  f1-score   support
-
-           0     0.9905    0.9993    0.9949   6148305
-           1     0.9790    0.7939    0.8768    263382
-           2     0.9959    0.8452    0.9144     29944
-
-    accuracy                         0.9901   6441631
-   macro avg     0.9885    0.8795    0.9287   6441631
-weighted avg     0.9901    0.9901    0.9897   6441631
-
-Confusion Matrix:
-[[6143726    4477     102]
- [  54283  209096       3]
- [   4632       2   25310]]
-
------- Stage 2 with Naive Bayes ------
-Training Time: 0.15545 seconds
-Accuracy: 0.3713
-Precision: 0.9066
-Recall: 0.3713
-F1 Score: 0.4365
-F2 Score: 0.3578
-
-              precision    recall  f1-score   support
-
-           0     0.9970    0.2978    0.4586    213678
-           1     0.1434    0.9924    0.2506     25312
-
-    accuracy                         0.3713    238990
-   macro avg     0.5702    0.6451    0.3546    238990
-weighted avg     0.9066    0.3713    0.4365    238990
-
-Confusion Matrix:
-[[ 63624 150054]
- [   192  25120]]
-
-Combined Classification Report:
-Accuracy: 0.9674
-Precision: 0.9863
-Recall: 0.9674
-F1 Score: 0.9664
-F2 Score: 0.9655
-
-              precision    recall  f1-score   support
-
-           0     0.9905    0.9993    0.9949   6148305
-           1     0.9844    0.2385    0.3840    263382
-           2     0.1434    0.8389    0.2449     29944
-
-    accuracy                         0.9674   6441631
-   macro avg     0.7061    0.6922    0.5413   6441631
-weighted avg     0.9863    0.9674    0.9664   6441631
-
-Confusion Matrix:
-[[6143726     803    3776]
- [  54283   62821  146278]
- [   4632     192   25120]]
-
------- Stage 2 with KNN (k=5) ------
-Training Time: 1.95151 seconds
-Accuracy: 0.9972
-Precision: 0.9973
-Recall: 0.9972
-F1 Score: 0.9972
-F2 Score: 0.9972
-
-              precision    recall  f1-score   support
-
-           0     0.9999    0.9969    0.9984    213678
-           1     0.9745    0.9996    0.9869     25312
-
-    accuracy                         0.9972    238990
-   macro avg     0.9872    0.9982    0.9926    238990
-weighted avg     0.9973    0.9972    0.9972    238990
-
-Confusion Matrix:
-[[213016    662]
- [    11  25301]]
-
-Combined Classification Report:
-Accuracy: 0.9901
-Precision: 0.9901
-Recall: 0.9901
-F1 Score: 0.9897
-F2 Score: 0.9899
-
-              precision    recall  f1-score   support
-
-           0     0.9905    0.9993    0.9949   6148305
-           1     0.9815    0.7938    0.8777    263382
-           2     0.9745    0.8449    0.9051     29944
-
-    accuracy                         0.9901   6441631
-   macro avg     0.9822    0.8793    0.9259   6441631
-weighted avg     0.9901    0.9901    0.9897   6441631
-
-Confusion Matrix:
-[[6143726    3936     643]
- [  54283  209080      19]
- [   4632      11   25301]]
-
------- Stage 2 with Gradient Boosting ------
-Training Time: 70.20510 seconds
-Accuracy: 0.9974
-Precision: 0.9974
-Recall: 0.9974
-F1 Score: 0.9974
-F2 Score: 0.9974
-
-              precision    recall  f1-score   support
-
-           0     0.9986    0.9985    0.9986    213678
-           1     0.9874    0.9885    0.9879     25312
-
-    accuracy                         0.9974    238990
-   macro avg     0.9930    0.9935    0.9932    238990
-weighted avg     0.9974    0.9974    0.9974    238990
-
-Confusion Matrix:
-[[213358    320]
- [   292  25020]]
-
-Combined Classification Report:
-Accuracy: 0.9901
-Precision: 0.9900
-Recall: 0.9901
-F1 Score: 0.9896
-F2 Score: 0.9898
-
-              precision    recall  f1-score   support
-
-           0     0.9905    0.9993    0.9949   6148305
-           1     0.9778    0.7932    0.8759    263382
-           2     0.9874    0.8356    0.9051     29944
-
-    accuracy                         0.9901   6441631
-   macro avg     0.9852    0.8760    0.9253   6441631
-weighted avg     0.9900    0.9901    0.9896   6441631
-
-Confusion Matrix:
-[[6143726    4448     131]
- [  54283  208910     189]
- [   4632     292   25020]]
-
------- Stage 2 with Logistic Regression ------
-Training Time: 3.22892 seconds
-Accuracy: 0.9283
-Precision: 0.9242
-Recall: 0.9283
-F1 Score: 0.9258
-F2 Score: 0.9272
-
-              precision    recall  f1-score   support
-
-           0     0.9521    0.9684    0.9602    213678
-           1     0.6885    0.5891    0.6349     25312
-
-    accuracy                         0.9283    238990
-   macro avg     0.8203    0.7788    0.7976    238990
-weighted avg     0.9242    0.9283    0.9258    238990
-
-Confusion Matrix:
-[[206931   6747]
- [ 10400  14912]]
-
-Combined Classification Report:
-Accuracy: 0.9876
-Precision: 0.9868
-Recall: 0.9876
-F1 Score: 0.9868
-F2 Score: 0.9872
-
-              precision    recall  f1-score   support
-
-           0     0.9905    0.9993    0.9949   6148305
-           1     0.9353    0.7717    0.8457    263382
-           2     0.6885    0.4980    0.5780     29944
-
-    accuracy                         0.9876   6441631
-   macro avg     0.8714    0.7563    0.8062   6441631
-weighted avg     0.9868    0.9876    0.9868   6441631
-
-Confusion Matrix:
-[[6143726    3669     910]
- [  54283  203262    5837]
- [   4632   10400   14912]]
-
---- Stage 1 with Logistic Regression ---
-Training Time: 71.24898 seconds
-Accuracy: 0.9478
-Precision: 0.9277
-Recall: 0.9478
-F1 Score: 0.9354
-F2 Score: 0.9426
-
-              precision    recall  f1-score   support
-
-           0     0.9583    0.9884    0.9731   6148305
-           1     0.2867    0.0976    0.1456    293326
-
-    accuracy                         0.9478   6441631
-   macro avg     0.6225    0.5430    0.5594   6441631
-weighted avg     0.9277    0.9478    0.9354   6441631
-
-Confusion Matrix:
-[[6077071   71234]
- [ 264701   28625]]
-
------- Stage 2 with Decision Tree (Gini) ------
-Training Time: 1.78103 seconds
-Tree Depth (Stage 2): 15
+Training Time: 139.04366 seconds
+Tree Depth: 49
 Accuracy: 0.9985
-Precision: 0.9988
+Precision: 0.9985
 Recall: 0.9985
-F1 Score: 0.9986
+F1 Score: 0.9985
 F2 Score: 0.9985
 
               precision    recall  f1-score   support
 
-           0     1.0000    0.9985    0.9993     99008
-           1     0.8536    1.0000    0.9210       851
+           0     0.9994    0.9990    0.9992   6148305
+           1     0.9796    0.9870    0.9833    293326
 
-    accuracy                         0.9985     99859
-   macro avg     0.9268    0.9993    0.9601     99859
-weighted avg     0.9988    0.9985    0.9986     99859
+    accuracy                         0.9985   6441631
+   macro avg     0.9895    0.9930    0.9912   6441631
+weighted avg     0.9985    0.9985    0.9985   6441631
 
 Confusion Matrix:
-[[98862   146]
- [    0   851]]
+[[6142270    6035]
+ [   3808  289518]]
 
-Combined Classification Report:
-Accuracy: 0.9478
-Precision: 0.9301
-Recall: 0.9478
-F1 Score: 0.9353
-F2 Score: 0.9426
+------ Stage 2 with Decision Tree (Gini) ------
+Training Time: 2.15876 seconds
+Tree Depth (Stage 2): 12
+Accuracy: 0.9998
+Precision: 0.9998
+Recall: 0.9998
+F1 Score: 0.9998
+F2 Score: 0.9998
 
               precision    recall  f1-score   support
 
-           0     0.9583    0.9884    0.9731   6148305
-           1     0.2809    0.1054    0.1533    263382
-           2     0.8536    0.0284    0.0550     29944
+           0     1.0000    0.9998    0.9999    265661
+           1     0.9979    0.9999    0.9989     29892
 
-    accuracy                         0.9478   6441631
-   macro avg     0.6976    0.3741    0.3938   6441631
-weighted avg     0.9301    0.9478    0.9353   6441631
+    accuracy                         0.9998    295553
+   macro avg     0.9989    0.9998    0.9994    295553
+weighted avg     0.9998    0.9998    0.9998    295553
 
 Confusion Matrix:
-[[6077071   71089     145]
- [ 235608   27773       1]
- [  29093       0     851]]
+[[265598     63]
+ [     4  29888]]
+
+Combined Classification Report:
+Accuracy: 0.9985
+Precision: 0.9985
+Recall: 0.9985
+F1 Score: 0.9985
+F2 Score: 0.9985
+
+              precision    recall  f1-score   support
+
+           0     0.9994    0.9990    0.9992   6148305
+           1     0.9775    0.9857    0.9816    263382
+           2     0.9979    0.9981    0.9980     29944
+
+    accuracy                         0.9985   6441631
+   macro avg     0.9916    0.9943    0.9929   6441631
+weighted avg     0.9985    0.9985    0.9985   6441631
+
+Confusion Matrix:
+[[6142270    5972      63]
+ [   3756  259626       0]
+ [     52       4   29888]]
 
 ------ Stage 2 with Random Forest (Gini) ------
-Training Time: 29.88965 seconds
-Random Forest Depths (Stage 2) -> Avg: 23.16, Max: 32, Min: 19
-Accuracy: 0.9999
-Precision: 0.9999
-Recall: 0.9999
-F1 Score: 0.9999
-F2 Score: 0.9999
+Training Time: 52.90861 seconds
+Random Forest Depths (Stage 2) -> Avg: 22.42, Max: 29, Min: 18
+Accuracy: 0.9998
+Precision: 0.9998
+Recall: 0.9998
+F1 Score: 0.9998
+F2 Score: 0.9998
 
               precision    recall  f1-score   support
 
-           0     1.0000    0.9999    0.9999     99008
-           1     0.9872    1.0000    0.9936       851
+           0     1.0000    0.9998    0.9999    265661
+           1     0.9980    0.9999    0.9989     29892
 
-    accuracy                         0.9999     99859
-   macro avg     0.9936    0.9999    0.9968     99859
-weighted avg     0.9999    0.9999    0.9999     99859
+    accuracy                         0.9998    295553
+   macro avg     0.9990    0.9998    0.9994    295553
+weighted avg     0.9998    0.9998    0.9998    295553
 
 Confusion Matrix:
-[[98997    11]
- [    0   851]]
+[[265600     61]
+ [     3  29889]]
 
 Combined Classification Report:
-Accuracy: 0.9478
-Precision: 0.9307
-Recall: 0.9478
-F1 Score: 0.9353
-F2 Score: 0.9426
+Accuracy: 0.9985
+Precision: 0.9985
+Recall: 0.9985
+F1 Score: 0.9985
+F2 Score: 0.9985
 
               precision    recall  f1-score   support
 
-           0     0.9583    0.9884    0.9731   6148305
-           1     0.2805    0.1054    0.1533    263382
-           2     0.9872    0.0284    0.0552     29944
+           0     0.9994    0.9990    0.9992   6148305
+           1     0.9775    0.9857    0.9816    263382
+           2     0.9980    0.9982    0.9981     29944
 
-    accuracy                         0.9478   6441631
-   macro avg     0.7420    0.3741    0.3939   6441631
-weighted avg     0.9307    0.9478    0.9353   6441631
+    accuracy                         0.9985   6441631
+   macro avg     0.9916    0.9943    0.9930   6441631
+weighted avg     0.9985    0.9985    0.9985   6441631
 
 Confusion Matrix:
-[[6077071   71225       9]
- [ 235608   27772       2]
- [  29093       0     851]]
+[[6142270    5976      59]
+ [   3756  259624       2]
+ [     52       3   29889]]
 
 ------ Stage 2 with Naive Bayes ------
-Training Time: 0.14396 seconds
-Accuracy: 0.2086
-Precision: 0.9913
-Recall: 0.2086
-F1 Score: 0.3332
-F2 Score: 0.2386
+Training Time: 0.33018 seconds
+Accuracy: 0.3383
+Precision: 0.9064
+Recall: 0.3383
+F1 Score: 0.4001
+F2 Score: 0.3229
 
               precision    recall  f1-score   support
 
-           0     0.9997    0.2019    0.3359     99008
-           1     0.0106    0.9941    0.0210       851
+           0     0.9936    0.2655    0.4191    265661
+           1     0.1311    0.9848    0.2314     29892
 
-    accuracy                         0.2086     99859
-   macro avg     0.5052    0.5980    0.1784     99859
-weighted avg     0.9913    0.2086    0.3332     99859
+    accuracy                         0.3383    295553
+   macro avg     0.5624    0.6252    0.3252    295553
+weighted avg     0.9064    0.3383    0.4001    295553
 
 Confusion Matrix:
-[[19987 79021]
- [    5   846]]
+[[ 70540 195121]
+ [   453  29439]]
 
 Combined Classification Report:
-Accuracy: 0.9452
-Precision: 0.9365
-Recall: 0.9452
-F1 Score: 0.9319
-F2 Score: 0.9396
+Accuracy: 0.9689
+Precision: 0.9945
+Recall: 0.9689
+F1 Score: 0.9718
+F2 Score: 0.9682
 
               precision    recall  f1-score   support
 
-           0     0.9583    0.9884    0.9731   6148305
-           1     0.5345    0.0406    0.0754    263382
-           2     0.0106    0.0283    0.0154     29944
+           0     0.9994    0.9990    0.9992   6148305
+           1     0.9780    0.2636    0.4153    263382
+           2     0.1311    0.9831    0.2313     29944
 
-    accuracy                         0.9452   6441631
-   macro avg     0.5011    0.3524    0.3546   6441631
-weighted avg     0.9365    0.9452    0.9319   6441631
+    accuracy                         0.9689   6441631
+   macro avg     0.7028    0.7486    0.5486   6441631
+weighted avg     0.9945    0.9689    0.9718   6441631
 
 Confusion Matrix:
-[[6077071    9302   61932]
- [ 235608   10685   17089]
- [  29093       5     846]]
+[[6142270    1112    4923]
+ [   3756   69428  190198]
+ [     52     453   29439]]
 
 ------ Stage 2 with KNN (k=5) ------
-Training Time: 1.96004 seconds
-Accuracy: 0.9560
-Precision: 0.9928
-Recall: 0.9560
-F1 Score: 0.9714
-F2 Score: 0.9602
+Training Time: 3.55528 seconds
+Accuracy: 0.9985
+Precision: 0.9985
+Recall: 0.9985
+F1 Score: 0.9985
+F2 Score: 0.9985
 
               precision    recall  f1-score   support
 
-           0     1.0000    0.9557    0.9773     99008
-           1     0.1622    0.9988    0.2791       851
+           0     0.9997    0.9987    0.9992    265661
+           1     0.9885    0.9971    0.9928     29892
 
-    accuracy                         0.9560     99859
-   macro avg     0.5811    0.9772    0.6282     99859
-weighted avg     0.9928    0.9560    0.9714     99859
+    accuracy                         0.9985    295553
+   macro avg     0.9941    0.9979    0.9960    295553
+weighted avg     0.9985    0.9985    0.9985    295553
 
 Confusion Matrix:
-[[94617  4391]
- [    1   850]]
+[[265315    346]
+ [    88  29804]]
 
 Combined Classification Report:
-Accuracy: 0.9478
-Precision: 0.9274
-Recall: 0.9478
-F1 Score: 0.9354
-F2 Score: 0.9426
+Accuracy: 0.9984
+Precision: 0.9984
+Recall: 0.9984
+F1 Score: 0.9984
+F2 Score: 0.9984
 
               precision    recall  f1-score   support
 
-           0     0.9583    0.9884    0.9731   6148305
-           1     0.2934    0.1054    0.1551    263382
-           2     0.1622    0.0284    0.0483     29944
+           0     0.9994    0.9990    0.9992   6148305
+           1     0.9776    0.9851    0.9813    263382
+           2     0.9885    0.9953    0.9919     29944
 
-    accuracy                         0.9478   6441631
-   macro avg     0.4713    0.3741    0.3922   6441631
-weighted avg     0.9274    0.9478    0.9354   6441631
+    accuracy                         0.9984   6441631
+   macro avg     0.9885    0.9931    0.9908   6441631
+weighted avg     0.9984    0.9984    0.9984   6441631
 
 Confusion Matrix:
-[[6077071   66853    4381]
- [ 235608   27764      10]
- [  29093       1     850]]
+[[6142270    5857     178]
+ [   3756  259458     168]
+ [     52      88   29804]]
 
 ------ Stage 2 with Gradient Boosting ------
-Training Time: 70.08526 seconds
+Training Time: 106.43673 seconds
+Accuracy: 0.9966
+Precision: 0.9966
+Recall: 0.9966
+F1 Score: 0.9966
+F2 Score: 0.9966
+
+              precision    recall  f1-score   support
+
+           0     0.9979    0.9982    0.9981    265661
+           1     0.9844    0.9816    0.9830     29892
+
+    accuracy                         0.9966    295553
+   macro avg     0.9912    0.9899    0.9905    295553
+weighted avg     0.9966    0.9966    0.9966    295553
+
+Confusion Matrix:
+[[265196    465]
+ [   550  29342]]
+
+Combined Classification Report:
 Accuracy: 0.9983
 Precision: 0.9983
 Recall: 0.9983
@@ -1611,80 +225,1456 @@ F2 Score: 0.9983
 
               precision    recall  f1-score   support
 
-           0     0.9994    0.9989    0.9991     99008
-           1     0.8767    0.9271    0.9012       851
+           0     0.9994    0.9990    0.9992   6148305
+           1     0.9756    0.9843    0.9799    263382
+           2     0.9844    0.9799    0.9821     29944
 
-    accuracy                         0.9983     99859
-   macro avg     0.9380    0.9630    0.9502     99859
-weighted avg     0.9983    0.9983    0.9983     99859
-
-Confusion Matrix:
-[[98897   111]
- [   62   789]]
-
-Combined Classification Report:
-Accuracy: 0.9478
-Precision: 0.9301
-Recall: 0.9478
-F1 Score: 0.9353
-F2 Score: 0.9426
-
-              precision    recall  f1-score   support
-
-           0     0.9583    0.9884    0.9731   6148305
-           1     0.2799    0.1051    0.1529    263382
-           2     0.8767    0.0263    0.0512     29944
-
-    accuracy                         0.9478   6441631
-   macro avg     0.7049    0.3733    0.3924   6441631
-weighted avg     0.9301    0.9478    0.9353   6441631
+    accuracy                         0.9983   6441631
+   macro avg     0.9865    0.9877    0.9871   6441631
+weighted avg     0.9983    0.9983    0.9983   6441631
 
 Confusion Matrix:
-[[6077071   71203      31]
- [ 235608   27694      80]
- [  29093      62     789]]
+[[6142270    5942      93]
+ [   3756  259254     372]
+ [     52     550   29342]]
 
 ------ Stage 2 with Logistic Regression ------
-Training Time: 3.13499 seconds
-Accuracy: 0.9660
-Precision: 0.9835
-Recall: 0.9660
-F1 Score: 0.9746
-F2 Score: 0.9693
+Training Time: 57.80845 seconds
+Accuracy: 0.9452
+Precision: 0.9431
+Recall: 0.9452
+F1 Score: 0.9439
+F2 Score: 0.9446
 
               precision    recall  f1-score   support
 
-           0     0.9918    0.9738    0.9827     99008
-           1     0.0189    0.0588    0.0286       851
+           0     0.9643    0.9751    0.9697    265661
+           1     0.7544    0.6792    0.7148     29892
 
-    accuracy                         0.9660     99859
-   macro avg     0.5053    0.5163    0.5056     99859
-weighted avg     0.9835    0.9660    0.9746     99859
+    accuracy                         0.9452    295553
+   macro avg     0.8593    0.8271    0.8422    295553
+weighted avg     0.9431    0.9452    0.9439    295553
 
 Confusion Matrix:
-[[96412  2596]
- [  801    50]]
+[[259051   6610]
+ [  9590  20302]]
 
 Combined Classification Report:
-Accuracy: 0.9477
-Precision: 0.9263
-Recall: 0.9477
-F1 Score: 0.9351
+Accuracy: 0.9960
+Precision: 0.9959
+Recall: 0.9960
+F1 Score: 0.9959
+F2 Score: 0.9960
+
+              precision    recall  f1-score   support
+
+           0     0.9994    0.9990    0.9992   6148305
+           1     0.9425    0.9613    0.9518    263382
+           2     0.7544    0.6780    0.7142     29944
+
+    accuracy                         0.9960   6441631
+   macro avg     0.8987    0.8794    0.8884   6441631
+weighted avg     0.9959    0.9960    0.9959   6441631
+
+Confusion Matrix:
+[[6142270    5865     170]
+ [   3756  253186    6440]
+ [     52    9590   20302]]
+
+--- Stage 1 with Random Forest (Gini) ---
+Training Time: 2229.40786 seconds
+Random Forest Depths -> Avg: 46.48, Max: 53, Min: 40
+Accuracy: 0.9991
+Precision: 0.9991
+Recall: 0.9991
+F1 Score: 0.9991
+F2 Score: 0.9991
+
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9942    0.9860    0.9901    293326
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9967    0.9929    0.9948   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+Confusion Matrix:
+[[6146604    1701]
+ [   4092  289234]]
+
+------ Stage 2 with Decision Tree (Gini) ------
+Training Time: 1.24440 seconds
+Tree Depth (Stage 2): 12
+Accuracy: 0.9999
+Precision: 0.9999
+Recall: 0.9999
+F1 Score: 0.9999
+F2 Score: 0.9999
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    261019
+           1     0.9993    0.9999    0.9996     29916
+
+    accuracy                         0.9999    290935
+   macro avg     0.9997    0.9999    0.9998    290935
+weighted avg     0.9999    0.9999    0.9999    290935
+
+Confusion Matrix:
+[[260999     20]
+ [     2  29914]]
+
+Combined Classification Report:
+Accuracy: 0.9991
+Precision: 0.9991
+Recall: 0.9991
+F1 Score: 0.9991
+F2 Score: 0.9991
+
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9935    0.9846    0.9890    263382
+           2     0.9993    0.9990    0.9992     29944
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9974    0.9944    0.9959   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+Confusion Matrix:
+[[6146604    1683      18]
+ [   4064  259316       2]
+ [     28       2   29914]]
+
+------ Stage 2 with Random Forest (Gini) ------
+Training Time: 29.66727 seconds
+Random Forest Depths (Stage 2) -> Avg: 22.42, Max: 29, Min: 18
+Accuracy: 0.9999
+Precision: 0.9999
+Recall: 0.9999
+F1 Score: 0.9999
+F2 Score: 0.9999
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000    261019
+           1     0.9992    1.0000    0.9996     29916
+
+    accuracy                         0.9999    290935
+   macro avg     0.9996    1.0000    0.9998    290935
+weighted avg     0.9999    0.9999    0.9999    290935
+
+Confusion Matrix:
+[[260994     25]
+ [     0  29916]]
+
+Combined Classification Report:
+Accuracy: 0.9991
+Precision: 0.9991
+Recall: 0.9991
+F1 Score: 0.9991
+F2 Score: 0.9991
+
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9936    0.9846    0.9890    263382
+           2     0.9992    0.9991    0.9991     29944
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9974    0.9944    0.9959   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+Confusion Matrix:
+[[6146604    1679      22]
+ [   4064  259315       3]
+ [     28       0   29916]]
+
+------ Stage 2 with Naive Bayes ------
+Training Time: 0.17844 seconds
+Accuracy: 0.3397
+Precision: 0.9051
+Recall: 0.3397
+F1 Score: 0.4004
+F2 Score: 0.3238
+
+              precision    recall  f1-score   support
+
+           0     0.9935    0.2658    0.4194    261019
+           1     0.1332    0.9849    0.2347     29916
+
+    accuracy                         0.3397    290935
+   macro avg     0.5634    0.6253    0.3270    290935
+weighted avg     0.9051    0.3397    0.4004    290935
+
+Confusion Matrix:
+[[ 69371 191648]
+ [   453  29463]]
+
+Combined Classification Report:
+Accuracy: 0.9695
+Precision: 0.9950
+Recall: 0.9695
+F1 Score: 0.9721
+F2 Score: 0.9687
+
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9919    0.2630    0.4157    263382
+           2     0.1332    0.9839    0.2347     29944
+
+    accuracy                         0.9695   6441631
+   macro avg     0.7082    0.7489    0.5500   6441631
+weighted avg     0.9950    0.9695    0.9721   6441631
+
+Confusion Matrix:
+[[6146604     111    1590]
+ [   4064   69260  190058]
+ [     28     453   29463]]
+
+------ Stage 2 with KNN (k=5) ------
+Training Time: 2.31745 seconds
+Accuracy: 0.9991
+Precision: 0.9991
+Recall: 0.9991
+F1 Score: 0.9991
+F2 Score: 0.9991
+
+              precision    recall  f1-score   support
+
+           0     0.9997    0.9993    0.9995    261019
+           1     0.9943    0.9970    0.9956     29916
+
+    accuracy                         0.9991    290935
+   macro avg     0.9970    0.9982    0.9976    290935
+weighted avg     0.9991    0.9991    0.9991    290935
+
+Confusion Matrix:
+[[260847    172]
+ [    89  29827]]
+
+Combined Classification Report:
+Accuracy: 0.9991
+Precision: 0.9991
+Recall: 0.9991
+F1 Score: 0.9991
+F2 Score: 0.9991
+
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9932    0.9840    0.9886    263382
+           2     0.9943    0.9961    0.9952     29944
+
+    accuracy                         0.9991   6441631
+   macro avg     0.9956    0.9933    0.9944   6441631
+weighted avg     0.9991    0.9991    0.9991   6441631
+
+Confusion Matrix:
+[[6146604    1681      20]
+ [   4064  259166     152]
+ [     28      89   29827]]
+
+------ Stage 2 with Gradient Boosting ------
+Training Time: 75.47619 seconds
+Accuracy: 0.9967
+Precision: 0.9967
+Recall: 0.9967
+F1 Score: 0.9967
+F2 Score: 0.9967
+
+              precision    recall  f1-score   support
+
+           0     0.9979    0.9984    0.9982    261019
+           1     0.9863    0.9815    0.9839     29916
+
+    accuracy                         0.9967    290935
+   macro avg     0.9921    0.9900    0.9910    290935
+weighted avg     0.9967    0.9967    0.9967    290935
+
+Confusion Matrix:
+[[260610    409]
+ [   554  29362]]
+
+Combined Classification Report:
+Accuracy: 0.9990
+Precision: 0.9990
+Recall: 0.9990
+F1 Score: 0.9990
+F2 Score: 0.9990
+
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9915    0.9831    0.9873    263382
+           2     0.9863    0.9806    0.9834     29944
+
+    accuracy                         0.9990   6441631
+   macro avg     0.9924    0.9878    0.9901   6441631
+weighted avg     0.9990    0.9990    0.9990   6441631
+
+Confusion Matrix:
+[[6146604    1670      31]
+ [   4064  258940     378]
+ [     28     554   29362]]
+
+------ Stage 2 with Logistic Regression ------
+Training Time: 29.98945 seconds
+Accuracy: 0.9447
+Precision: 0.9425
+Recall: 0.9447
+F1 Score: 0.9433
+F2 Score: 0.9441
+
+              precision    recall  f1-score   support
+
+           0     0.9637    0.9751    0.9693    261019
+           1     0.7576    0.6792    0.7163     29916
+
+    accuracy                         0.9447    290935
+   macro avg     0.8606    0.8272    0.8428    290935
+weighted avg     0.9425    0.9447    0.9433    290935
+
+Confusion Matrix:
+[[254517   6502]
+ [  9596  20320]]
+
+Combined Classification Report:
+Accuracy: 0.9966
+Precision: 0.9965
+Recall: 0.9966
+F1 Score: 0.9965
+F2 Score: 0.9966
+
+              precision    recall  f1-score   support
+
+           0     0.9993    0.9997    0.9995   6148305
+           1     0.9573    0.9600    0.9587    263382
+           2     0.7576    0.6786    0.7159     29944
+
+    accuracy                         0.9966   6441631
+   macro avg     0.9048    0.8794    0.8914   6441631
+weighted avg     0.9965    0.9966    0.9965   6441631
+
+Confusion Matrix:
+[[6146604    1669      32]
+ [   4064  252848    6470]
+ [     28    9596   20320]]
+
+--- Stage 1 with Naive Bayes ---
+Training Time: 4.11786 seconds
+Accuracy: 0.9547
+Precision: 0.9429
+Recall: 0.9547
+F1 Score: 0.9333
+F2 Score: 0.9460
+
+              precision    recall  f1-score   support
+
+           0     0.9549    0.9998    0.9768   6148305
+           1     0.6908    0.0110    0.0217    293326
+
+    accuracy                         0.9547   6441631
+   macro avg     0.8229    0.5054    0.4993   6441631
+weighted avg     0.9429    0.9547    0.9333   6441631
+
+Confusion Matrix:
+[[6146857    1448]
+ [ 290091    3235]]
+
+------ Stage 2 with Decision Tree (Gini) ------
+Training Time: 1.89529 seconds
+Tree Depth (Stage 2): 12
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1 Score: 1.0000
+F2 Score: 1.0000
+
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000      4683
+
+    accuracy                         1.0000      4683
+   macro avg     1.0000    1.0000    1.0000      4683
+weighted avg     1.0000    1.0000    1.0000      4683
+
+Confusion Matrix:
+[[4683]]
+
+Combined Classification Report:
+Accuracy: 0.9547
+Precision: 0.9397
+Recall: 0.9547
+F1 Score: 0.9333
+F2 Score: 0.9460
+
+              precision    recall  f1-score   support
+
+           0     0.9549    0.9998    0.9768   6148305
+           1     0.6908    0.0123    0.0241    263382
+           2     0.0000    0.0000    0.0000     29944
+
+    accuracy                         0.9547   6441631
+   macro avg     0.5486    0.3373    0.3337   6441631
+weighted avg     0.9397    0.9547    0.9333   6441631
+
+Confusion Matrix:
+[[6146857    1448       0]
+ [ 260147    3235       0]
+ [  29944       0       0]]
+
+------ Stage 2 with Random Forest (Gini) ------
+Training Time: 42.21846 seconds
+Random Forest Depths (Stage 2) -> Avg: 22.42, Max: 29, Min: 18
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1 Score: 1.0000
+F2 Score: 1.0000
+
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000      4683
+
+    accuracy                         1.0000      4683
+   macro avg     1.0000    1.0000    1.0000      4683
+weighted avg     1.0000    1.0000    1.0000      4683
+
+Confusion Matrix:
+[[4683]]
+
+Combined Classification Report:
+Accuracy: 0.9547
+Precision: 0.9397
+Recall: 0.9547
+F1 Score: 0.9333
+F2 Score: 0.9460
+
+              precision    recall  f1-score   support
+
+           0     0.9549    0.9998    0.9768   6148305
+           1     0.6908    0.0123    0.0241    263382
+           2     0.0000    0.0000    0.0000     29944
+
+    accuracy                         0.9547   6441631
+   macro avg     0.5486    0.3373    0.3337   6441631
+weighted avg     0.9397    0.9547    0.9333   6441631
+
+Confusion Matrix:
+[[6146857    1448       0]
+ [ 260147    3235       0]
+ [  29944       0       0]]
+
+------ Stage 2 with Naive Bayes ------
+Training Time: 0.20847 seconds
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1 Score: 1.0000
+F2 Score: 1.0000
+
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000      4683
+
+    accuracy                         1.0000      4683
+   macro avg     1.0000    1.0000    1.0000      4683
+weighted avg     1.0000    1.0000    1.0000      4683
+
+Confusion Matrix:
+[[4683]]
+
+Combined Classification Report:
+Accuracy: 0.9547
+Precision: 0.9397
+Recall: 0.9547
+F1 Score: 0.9333
+F2 Score: 0.9460
+
+              precision    recall  f1-score   support
+
+           0     0.9549    0.9998    0.9768   6148305
+           1     0.6908    0.0123    0.0241    263382
+           2     0.0000    0.0000    0.0000     29944
+
+    accuracy                         0.9547   6441631
+   macro avg     0.5486    0.3373    0.3337   6441631
+weighted avg     0.9397    0.9547    0.9333   6441631
+
+Confusion Matrix:
+[[6146857    1448       0]
+ [ 260147    3235       0]
+ [  29944       0       0]]
+
+------ Stage 2 with KNN (k=5) ------
+Training Time: 2.56517 seconds
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1 Score: 1.0000
+F2 Score: 1.0000
+
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000      4683
+
+    accuracy                         1.0000      4683
+   macro avg     1.0000    1.0000    1.0000      4683
+weighted avg     1.0000    1.0000    1.0000      4683
+
+Confusion Matrix:
+[[4683]]
+
+Combined Classification Report:
+Accuracy: 0.9547
+Precision: 0.9397
+Recall: 0.9547
+F1 Score: 0.9333
+F2 Score: 0.9460
+
+              precision    recall  f1-score   support
+
+           0     0.9549    0.9998    0.9768   6148305
+           1     0.6908    0.0123    0.0241    263382
+           2     0.0000    0.0000    0.0000     29944
+
+    accuracy                         0.9547   6441631
+   macro avg     0.5486    0.3373    0.3337   6441631
+weighted avg     0.9397    0.9547    0.9333   6441631
+
+Confusion Matrix:
+[[6146857    1448       0]
+ [ 260147    3235       0]
+ [  29944       0       0]]
+
+------ Stage 2 with Gradient Boosting ------
+Training Time: 70.77493 seconds
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1 Score: 1.0000
+F2 Score: 1.0000
+
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000      4683
+
+    accuracy                         1.0000      4683
+   macro avg     1.0000    1.0000    1.0000      4683
+weighted avg     1.0000    1.0000    1.0000      4683
+
+Confusion Matrix:
+[[4683]]
+
+Combined Classification Report:
+Accuracy: 0.9547
+Precision: 0.9397
+Recall: 0.9547
+F1 Score: 0.9333
+F2 Score: 0.9460
+
+              precision    recall  f1-score   support
+
+           0     0.9549    0.9998    0.9768   6148305
+           1     0.6908    0.0123    0.0241    263382
+           2     0.0000    0.0000    0.0000     29944
+
+    accuracy                         0.9547   6441631
+   macro avg     0.5486    0.3373    0.3337   6441631
+weighted avg     0.9397    0.9547    0.9333   6441631
+
+Confusion Matrix:
+[[6146857    1448       0]
+ [ 260147    3235       0]
+ [  29944       0       0]]
+
+------ Stage 2 with Logistic Regression ------
+Training Time: 30.93797 seconds
+Accuracy: 0.9974
+Precision: 1.0000
+Recall: 0.9974
+F1 Score: 0.9987
+F2 Score: 0.9979
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9974    0.9987      4683
+           1     0.0000    0.0000    0.0000         0
+
+    accuracy                         0.9974      4683
+   macro avg     0.5000    0.4987    0.4994      4683
+weighted avg     1.0000    0.9974    0.9987      4683
+
+Confusion Matrix:
+[[4671   12]
+ [   0    0]]
+
+Combined Classification Report:
+Accuracy: 0.9547
+Precision: 0.9398
+Recall: 0.9547
+F1 Score: 0.9333
+F2 Score: 0.9460
+
+              precision    recall  f1-score   support
+
+           0     0.9549    0.9998    0.9768   6148305
+           1     0.6926    0.0123    0.0241    263382
+           2     0.0000    0.0000    0.0000     29944
+
+    accuracy                         0.9547   6441631
+   macro avg     0.5492    0.3373    0.3337   6441631
+weighted avg     0.9398    0.9547    0.9333   6441631
+
+Confusion Matrix:
+[[6146857    1436      12]
+ [ 260147    3235       0]
+ [  29944       0       0]]
+
+--- Stage 1 with KNN (k=5) ---
+Training Time: 75.62552 seconds
+Accuracy: 0.9935
+Precision: 0.9935
+Recall: 0.9935
+F1 Score: 0.9935
+F2 Score: 0.9935
+
+              precision    recall  f1-score   support
+
+           0     0.9969    0.9963    0.9966   6148305
+           1     0.9240    0.9342    0.9291    293326
+
+    accuracy                         0.9935   6441631
+   macro avg     0.9604    0.9653    0.9628   6441631
+weighted avg     0.9935    0.9935    0.9935   6441631
+
+Confusion Matrix:
+[[6125761   22544]
+ [  19295  274031]]
+
+------ Stage 2 with Decision Tree (Gini) ------
+Training Time: 1.29588 seconds
+Tree Depth (Stage 2): 12
+Accuracy: 0.9990
+Precision: 0.9990
+Recall: 0.9990
+F1 Score: 0.9990
+F2 Score: 0.9990
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9989    0.9994    266909
+           1     0.9900    1.0000    0.9950     29666
+
+    accuracy                         0.9990    296575
+   macro avg     0.9950    0.9994    0.9972    296575
+weighted avg     0.9990    0.9990    0.9990    296575
+
+Confusion Matrix:
+[[266609    300]
+ [     0  29666]]
+
+Combined Classification Report:
+Accuracy: 0.9935
+Precision: 0.9935
+Recall: 0.9935
+F1 Score: 0.9935
+F2 Score: 0.9935
+
+              precision    recall  f1-score   support
+
+           0     0.9969    0.9963    0.9966   6148305
+           1     0.9166    0.9278    0.9221    263382
+           2     0.9900    0.9907    0.9904     29944
+
+    accuracy                         0.9935   6441631
+   macro avg     0.9678    0.9716    0.9697   6441631
+weighted avg     0.9935    0.9935    0.9935   6441631
+
+Confusion Matrix:
+[[6125761   22244     300]
+ [  19017  244365       0]
+ [    278       0   29666]]
+
+------ Stage 2 with Random Forest (Gini) ------
+Training Time: 28.39028 seconds
+Random Forest Depths (Stage 2) -> Avg: 22.42, Max: 29, Min: 18
+Accuracy: 0.9991
+Precision: 0.9991
+Recall: 0.9991
+F1 Score: 0.9991
+F2 Score: 0.9991
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9990    0.9995    266909
+           1     0.9912    1.0000    0.9956     29666
+
+    accuracy                         0.9991    296575
+   macro avg     0.9956    0.9995    0.9975    296575
+weighted avg     0.9991    0.9991    0.9991    296575
+
+Confusion Matrix:
+[[266646    263]
+ [     1  29665]]
+
+Combined Classification Report:
+Accuracy: 0.9935
+Precision: 0.9935
+Recall: 0.9935
+F1 Score: 0.9935
+F2 Score: 0.9935
+
+              precision    recall  f1-score   support
+
+           0     0.9969    0.9963    0.9966   6148305
+           1     0.9164    0.9278    0.9221    263382
+           2     0.9912    0.9907    0.9909     29944
+
+    accuracy                         0.9935   6441631
+   macro avg     0.9682    0.9716    0.9699   6441631
+weighted avg     0.9935    0.9935    0.9935   6441631
+
+Confusion Matrix:
+[[6125761   22282     262]
+ [  19017  244364       1]
+ [    278       1   29665]]
+
+------ Stage 2 with Naive Bayes ------
+Training Time: 0.17087 seconds
+Accuracy: 0.3379
+Precision: 0.9073
+Recall: 0.3379
+F1 Score: 0.4006
+F2 Score: 0.3229
+
+              precision    recall  f1-score   support
+
+           0     0.9937    0.2660    0.4196    266909
+           1     0.1298    0.9848    0.2293     29666
+
+    accuracy                         0.3379    296575
+   macro avg     0.5617    0.6254    0.3245    296575
+weighted avg     0.9073    0.3379    0.4006    296575
+
+Confusion Matrix:
+[[ 70987 195922]
+ [   450  29216]]
+
+Combined Classification Report:
+Accuracy: 0.9660
+Precision: 0.9906
+Recall: 0.9660
+F1 Score: 0.9687
+F2 Score: 0.9653
+
+              precision    recall  f1-score   support
+
+           0     0.9969    0.9963    0.9966   6148305
+           1     0.9430    0.2558    0.4024    263382
+           2     0.1298    0.9757    0.2291     29944
+
+    accuracy                         0.9660   6441631
+   macro avg     0.6899    0.7426    0.5427   6441631
+weighted avg     0.9906    0.9660    0.9687   6441631
+
+Confusion Matrix:
+[[6125761    3619   18925]
+ [  19017   67368  176997]
+ [    278     450   29216]]
+
+------ Stage 2 with KNN (k=5) ------
+Training Time: 1.92335 seconds
+Accuracy: 0.9942
+Precision: 0.9945
+Recall: 0.9942
+F1 Score: 0.9943
+F2 Score: 0.9942
+
+              precision    recall  f1-score   support
+
+           0     0.9999    0.9936    0.9968    266909
+           1     0.9456    0.9993    0.9717     29666
+
+    accuracy                         0.9942    296575
+   macro avg     0.9728    0.9965    0.9843    296575
+weighted avg     0.9945    0.9942    0.9943    296575
+
+Confusion Matrix:
+[[265205   1704]
+ [    20  29646]]
+
+Combined Classification Report:
+Accuracy: 0.9935
+Precision: 0.9935
+Recall: 0.9935
+F1 Score: 0.9935
+F2 Score: 0.9935
+
+              precision    recall  f1-score   support
+
+           0     0.9969    0.9963    0.9966   6148305
+           1     0.9211    0.9276    0.9244    263382
+           2     0.9456    0.9900    0.9673     29944
+
+    accuracy                         0.9935   6441631
+   macro avg     0.9545    0.9713    0.9628   6441631
+weighted avg     0.9935    0.9935    0.9935   6441631
+
+Confusion Matrix:
+[[6125761   20895    1649]
+ [  19017  244310      55]
+ [    278      20   29646]]
+
+------ Stage 2 with Gradient Boosting ------
+Training Time: 59.53706 seconds
+Accuracy: 0.9957
+Precision: 0.9957
+Recall: 0.9957
+F1 Score: 0.9957
+F2 Score: 0.9957
+
+              precision    recall  f1-score   support
+
+           0     0.9980    0.9972    0.9976    266909
+           1     0.9747    0.9823    0.9785     29666
+
+    accuracy                         0.9957    296575
+   macro avg     0.9864    0.9898    0.9880    296575
+weighted avg     0.9957    0.9957    0.9957    296575
+
+Confusion Matrix:
+[[266152    757]
+ [   524  29142]]
+
+Combined Classification Report:
+Accuracy: 0.9934
+Precision: 0.9934
+Recall: 0.9934
+F1 Score: 0.9934
+F2 Score: 0.9934
+
+              precision    recall  f1-score   support
+
+           0     0.9969    0.9963    0.9966   6148305
+           1     0.9154    0.9268    0.9211    263382
+           2     0.9747    0.9732    0.9739     29944
+
+    accuracy                         0.9934   6441631
+   macro avg     0.9623    0.9655    0.9639   6441631
+weighted avg     0.9934    0.9934    0.9934   6441631
+
+Confusion Matrix:
+[[6125761   22046     498]
+ [  19017  244106     259]
+ [    278     524   29142]]
+
+------ Stage 2 with Logistic Regression ------
+Training Time: 31.46901 seconds
+Accuracy: 0.9428
+Precision: 0.9412
+Recall: 0.9428
+F1 Score: 0.9419
 F2 Score: 0.9424
 
               precision    recall  f1-score   support
 
-           0     0.9583    0.9884    0.9731   6148305
-           1     0.2843    0.1049    0.1533    263382
-           2     0.0189    0.0017    0.0031     29944
+           0     0.9647    0.9720    0.9683    266909
+           1     0.7297    0.6802    0.7041     29666
 
-    accuracy                         0.9477   6441631
-   macro avg     0.4205    0.3650    0.3765   6441631
-weighted avg     0.9263    0.9477    0.9351   6441631
+    accuracy                         0.9428    296575
+   macro avg     0.8472    0.8261    0.8362    296575
+weighted avg     0.9412    0.9428    0.9419    296575
 
 Confusion Matrix:
-[[6077071   68777    2457]
- [ 235608   27635     139]
- [  29093     801      50]]
+[[259435   7474]
+ [  9487  20179]]
+
+Combined Classification Report:
+Accuracy: 0.9911
+Precision: 0.9911
+Recall: 0.9911
+F1 Score: 0.9911
+F2 Score: 0.9911
+
+              precision    recall  f1-score   support
+
+           0     0.9969    0.9963    0.9966   6148305
+           1     0.8864    0.9051    0.8956    263382
+           2     0.7297    0.6739    0.7007     29944
+
+    accuracy                         0.9911   6441631
+   macro avg     0.8710    0.8584    0.8643   6441631
+weighted avg     0.9911    0.9911    0.9911   6441631
+
+Confusion Matrix:
+[[6125761   21058    1486]
+ [  19017  238377    5988]
+ [    278    9487   20179]]
+
+--- Stage 1 with Gradient Boosting ---
+Training Time: 2433.51388 seconds
+Accuracy: 0.9732
+Precision: 0.9707
+Recall: 0.9732
+F1 Score: 0.9701
+F2 Score: 0.9717
+
+              precision    recall  f1-score   support
+
+           0     0.9772    0.9952    0.9861   6148305
+           1     0.8352    0.5130    0.6356    293326
+
+    accuracy                         0.9732   6441631
+   macro avg     0.9062    0.7541    0.8108   6441631
+weighted avg     0.9707    0.9732    0.9701   6441631
+
+Confusion Matrix:
+[[6118624   29681]
+ [ 142857  150469]]
+
+------ Stage 2 with Decision Tree (Gini) ------
+Training Time: 1.19654 seconds
+Tree Depth (Stage 2): 12
+Accuracy: 0.9980
+Precision: 0.9980
+Recall: 0.9980
+F1 Score: 0.9980
+F2 Score: 0.9980
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9978    0.9989    160945
+           1     0.9817    0.9999    0.9908     19205
+
+    accuracy                         0.9980    180150
+   macro avg     0.9909    0.9989    0.9948    180150
+weighted avg     0.9980    0.9980    0.9980    180150
+
+Confusion Matrix:
+[[160588    357]
+ [     1  19204]]
+
+Combined Classification Report:
+Accuracy: 0.9732
+Precision: 0.9707
+Recall: 0.9732
+F1 Score: 0.9701
+F2 Score: 0.9717
+
+              precision    recall  f1-score   support
+
+           0     0.9772    0.9952    0.9861   6148305
+           1     0.8174    0.4984    0.6192    263382
+           2     0.9817    0.6413    0.7758     29944
+
+    accuracy                         0.9732   6441631
+   macro avg     0.9254    0.7116    0.7937   6441631
+weighted avg     0.9707    0.9732    0.9701   6441631
+
+Confusion Matrix:
+[[6118624   29324     357]
+ [ 132118  131264       0]
+ [  10739       1   19204]]
+
+------ Stage 2 with Random Forest (Gini) ------
+Training Time: 27.99107 seconds
+Random Forest Depths (Stage 2) -> Avg: 22.42, Max: 29, Min: 18
+Accuracy: 0.9960
+Precision: 0.9962
+Recall: 0.9960
+F1 Score: 0.9961
+F2 Score: 0.9960
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9956    0.9978    160945
+           1     0.9642    0.9999    0.9817     19205
+
+    accuracy                         0.9960    180150
+   macro avg     0.9821    0.9978    0.9897    180150
+weighted avg     0.9962    0.9960    0.9961    180150
+
+Confusion Matrix:
+[[160231    714]
+ [     1  19204]]
+
+Combined Classification Report:
+Accuracy: 0.9732
+Precision: 0.9707
+Recall: 0.9732
+F1 Score: 0.9701
+F2 Score: 0.9717
+
+              precision    recall  f1-score   support
+
+           0     0.9772    0.9952    0.9861   6148305
+           1     0.8192    0.4984    0.6197    263382
+           2     0.9642    0.6413    0.7703     29944
+
+    accuracy                         0.9732   6441631
+   macro avg     0.9202    0.7116    0.7920   6441631
+weighted avg     0.9707    0.9732    0.9701   6441631
+
+Confusion Matrix:
+[[6118624   28969     712]
+ [ 132118  131262       2]
+ [  10739       1   19204]]
+
+------ Stage 2 with Naive Bayes ------
+Training Time: 0.17233 seconds
+Accuracy: 0.4342
+Precision: 0.9070
+Recall: 0.4342
+F1 Score: 0.5091
+F2 Score: 0.4275
+
+              precision    recall  f1-score   support
+
+           0     0.9964    0.3680    0.5375    160945
+           1     0.1573    0.9890    0.2715     19205
+
+    accuracy                         0.4342    180150
+   macro avg     0.5769    0.6785    0.4045    180150
+weighted avg     0.9070    0.4342    0.5091    180150
+
+Confusion Matrix:
+[[ 59224 101721]
+ [   211  18994]]
+
+Combined Classification Report:
+Accuracy: 0.9607
+Precision: 0.9683
+Recall: 0.9607
+F1 Score: 0.9552
+F2 Score: 0.9575
+
+              precision    recall  f1-score   support
+
+           0     0.9772    0.9952    0.9861   6148305
+           1     0.8529    0.1925    0.3141    263382
+           2     0.1573    0.6343    0.2521     29944
+
+    accuracy                         0.9607   6441631
+   macro avg     0.6625    0.6073    0.5174   6441631
+weighted avg     0.9683    0.9607    0.9552   6441631
+
+Confusion Matrix:
+[[6118624    8531   21150]
+ [ 132118   50693   80571]
+ [  10739     211   18994]]
+
+------ Stage 2 with KNN (k=5) ------
+Training Time: 1.85245 seconds
+Accuracy: 0.9941
+Precision: 0.9944
+Recall: 0.9941
+F1 Score: 0.9942
+F2 Score: 0.9941
+
+              precision    recall  f1-score   support
+
+           0     0.9999    0.9935    0.9967    160945
+           1     0.9483    0.9991    0.9730     19205
+
+    accuracy                         0.9941    180150
+   macro avg     0.9741    0.9963    0.9849    180150
+weighted avg     0.9944    0.9941    0.9942    180150
+
+Confusion Matrix:
+[[159900   1045]
+ [    18  19187]]
+
+Combined Classification Report:
+Accuracy: 0.9732
+Precision: 0.9706
+Recall: 0.9732
+F1 Score: 0.9701
+F2 Score: 0.9717
+
+              precision    recall  f1-score   support
+
+           0     0.9772    0.9952    0.9861   6148305
+           1     0.8206    0.4982    0.6200    263382
+           2     0.9483    0.6408    0.7648     29944
+
+    accuracy                         0.9732   6441631
+   macro avg     0.9154    0.7114    0.7903   6441631
+weighted avg     0.9706    0.9732    0.9701   6441631
+
+Confusion Matrix:
+[[6118624   28670    1011]
+ [ 132118  131230      34]
+ [  10739      18   19187]]
+
+------ Stage 2 with Gradient Boosting ------
+Training Time: 59.44127 seconds
+Accuracy: 0.9906
+Precision: 0.9913
+Recall: 0.9906
+F1 Score: 0.9908
+F2 Score: 0.9907
+
+              precision    recall  f1-score   support
+
+           0     0.9995    0.9900    0.9947    160945
+           1     0.9225    0.9958    0.9578     19205
+
+    accuracy                         0.9906    180150
+   macro avg     0.9610    0.9929    0.9762    180150
+weighted avg     0.9913    0.9906    0.9908    180150
+
+Confusion Matrix:
+[[159338   1607]
+ [    80  19125]]
+
+Combined Classification Report:
+Accuracy: 0.9732
+Precision: 0.9706
+Recall: 0.9732
+F1 Score: 0.9701
+F2 Score: 0.9716
+
+              precision    recall  f1-score   support
+
+           0     0.9772    0.9952    0.9861   6148305
+           1     0.8223    0.4977    0.6201    263382
+           2     0.9225    0.6387    0.7548     29944
+
+    accuracy                         0.9732   6441631
+   macro avg     0.9073    0.7105    0.7870   6441631
+weighted avg     0.9706    0.9732    0.9701   6441631
+
+Confusion Matrix:
+[[6118624   28249    1432]
+ [ 132118  131089     175]
+ [  10739      80   19125]]
+
+------ Stage 2 with Logistic Regression ------
+Training Time: 31.04566 seconds
+Accuracy: 0.9557
+Precision: 0.9539
+Recall: 0.9557
+F1 Score: 0.9544
+F2 Score: 0.9551
+
+              precision    recall  f1-score   support
+
+           0     0.9684    0.9825    0.9754    160945
+           1     0.8326    0.7315    0.7788     19205
+
+    accuracy                         0.9557    180150
+   macro avg     0.9005    0.8570    0.8771    180150
+weighted avg     0.9539    0.9557    0.9544    180150
+
+Confusion Matrix:
+[[158121   2824]
+ [  5157  14048]]
+
+Combined Classification Report:
+Accuracy: 0.9722
+Precision: 0.9691
+Recall: 0.9722
+F1 Score: 0.9689
+F2 Score: 0.9706
+
+              precision    recall  f1-score   support
+
+           0     0.9772    0.9952    0.9861   6148305
+           1     0.7969    0.4940    0.6100    263382
+           2     0.8326    0.4691    0.6001     29944
+
+    accuracy                         0.9722   6441631
+   macro avg     0.8689    0.6528    0.7321   6441631
+weighted avg     0.9691    0.9722    0.9689   6441631
+
+Confusion Matrix:
+[[6118624   27998    1683]
+ [ 132118  130123    1141]
+ [  10739    5157   14048]]
+
+--- Stage 1 with Logistic Regression ---
+Training Time: 610.94457 seconds
+Accuracy: 0.9554
+Precision: 0.9436
+Recall: 0.9554
+F1 Score: 0.9463
+F2 Score: 0.9514
+
+              precision    recall  f1-score   support
+
+           0     0.9635    0.9909    0.9770   6148305
+           1     0.5268    0.2122    0.3025    293326
+
+    accuracy                         0.9554   6441631
+   macro avg     0.7451    0.6015    0.6398   6441631
+weighted avg     0.9436    0.9554    0.9463   6441631
+
+Confusion Matrix:
+[[6092393   55912]
+ [ 231085   62241]]
+
+------ Stage 2 with Decision Tree (Gini) ------
+Training Time: 1.22246 seconds
+Tree Depth (Stage 2): 12
+Accuracy: 0.9948
+Precision: 0.9958
+Recall: 0.9948
+F1 Score: 0.9951
+F2 Score: 0.9948
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9947    0.9973    115678
+           1     0.8014    0.9992    0.8894      2475
+
+    accuracy                         0.9948    118153
+   macro avg     0.9007    0.9969    0.9434    118153
+weighted avg     0.9958    0.9948    0.9951    118153
+
+Confusion Matrix:
+[[115065    613]
+ [     2   2473]]
+
+Combined Classification Report:
+Accuracy: 0.9554
+Precision: 0.9445
+Recall: 0.9554
+F1 Score: 0.9461
+F2 Score: 0.9513
+
+              precision    recall  f1-score   support
+
+           0     0.9635    0.9909    0.9770   6148305
+           1     0.5194    0.2269    0.3158    263382
+           2     0.8014    0.0826    0.1497     29944
+
+    accuracy                         0.9554   6441631
+   macro avg     0.7614    0.4335    0.4809   6441631
+weighted avg     0.9445    0.9554    0.9461   6441631
+
+Confusion Matrix:
+[[6092393   55299     613]
+ [ 203616   59766       0]
+ [  27469       2    2473]]
+
+------ Stage 2 with Random Forest (Gini) ------
+Training Time: 28.46884 seconds
+Random Forest Depths (Stage 2) -> Avg: 22.42, Max: 29, Min: 18
+Accuracy: 0.9938
+Precision: 0.9952
+Recall: 0.9938
+F1 Score: 0.9942
+F2 Score: 0.9938
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9936    0.9968    115678
+           1     0.7708    1.0000    0.8706      2475
+
+    accuracy                         0.9938    118153
+   macro avg     0.8854    0.9968    0.9337    118153
+weighted avg     0.9952    0.9938    0.9942    118153
+
+Confusion Matrix:
+[[114942    736]
+ [     0   2475]]
+
+Combined Classification Report:
+Accuracy: 0.9554
+Precision: 0.9444
+Recall: 0.9554
+F1 Score: 0.9461
+F2 Score: 0.9513
+
+              precision    recall  f1-score   support
+
+           0     0.9635    0.9909    0.9770   6148305
+           1     0.5199    0.2269    0.3159    263382
+           2     0.7708    0.0827    0.1493     29944
+
+    accuracy                         0.9554   6441631
+   macro avg     0.7514    0.4335    0.4807   6441631
+weighted avg     0.9444    0.9554    0.9461   6441631
+
+Confusion Matrix:
+[[6092393   55178     734]
+ [ 203616   59764       2]
+ [  27469       0    2475]]
+
+------ Stage 2 with Naive Bayes ------
+Training Time: 0.16791 seconds
+Accuracy: 0.2980
+Precision: 0.9784
+Recall: 0.2980
+F1 Score: 0.4334
+F2 Score: 0.3265
+
+              precision    recall  f1-score   support
+
+           0     0.9987    0.2833    0.4414    115678
+           1     0.0285    0.9826    0.0554      2475
+
+    accuracy                         0.2980    118153
+   macro avg     0.5136    0.6330    0.2484    118153
+weighted avg     0.9784    0.2980    0.4334    118153
+
+Confusion Matrix:
+[[32777 82901]
+ [   43  2432]]
+
+Combined Classification Report:
+Accuracy: 0.9494
+Precision: 0.9458
+Recall: 0.9494
+F1 Score: 0.9385
+F2 Score: 0.9446
+
+              precision    recall  f1-score   support
+
+           0     0.9635    0.9909    0.9770   6148305
+           1     0.6370    0.0794    0.1412    263382
+           2     0.0285    0.0812    0.0422     29944
+
+    accuracy                         0.9494   6441631
+   macro avg     0.5430    0.3838    0.3868   6441631
+weighted avg     0.9458    0.9494    0.9385   6441631
+
+Confusion Matrix:
+[[6092393   11870   44042]
+ [ 203616   20907   38859]
+ [  27469      43    2432]]
+
+------ Stage 2 with KNN (k=5) ------
+Training Time: 1.73854 seconds
+Accuracy: 0.9910
+Precision: 0.9937
+Recall: 0.9910
+F1 Score: 0.9918
+F2 Score: 0.9911
+
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9908    0.9954    115678
+           1     0.6996    0.9984    0.8227      2475
+
+    accuracy                         0.9910    118153
+   macro avg     0.8498    0.9946    0.9090    118153
+weighted avg     0.9937    0.9910    0.9918    118153
+
+Confusion Matrix:
+[[114617   1061]
+ [     4   2471]]
+
+Combined Classification Report:
+Accuracy: 0.9554
+Precision: 0.9442
+Recall: 0.9554
+F1 Score: 0.9461
+F2 Score: 0.9513
+
+              precision    recall  f1-score   support
+
+           0     0.9635    0.9909    0.9770   6148305
+           1     0.5214    0.2269    0.3162    263382
+           2     0.6996    0.0825    0.1476     29944
+
+    accuracy                         0.9554   6441631
+   macro avg     0.7281    0.4334    0.4803   6441631
+weighted avg     0.9442    0.9554    0.9461   6441631
+
+Confusion Matrix:
+[[6092393   54857    1055]
+ [ 203616   59760       6]
+ [  27469       4    2471]]
+
+------ Stage 2 with Gradient Boosting ------
+Training Time: 60.27954 seconds
+Accuracy: 0.9883
+Precision: 0.9923
+Recall: 0.9883
+F1 Score: 0.9895
+F2 Score: 0.9886
+
+              precision    recall  f1-score   support
+
+           0     0.9998    0.9883    0.9940    115678
+           1     0.6446    0.9887    0.7804      2475
+
+    accuracy                         0.9883    118153
+   macro avg     0.8222    0.9885    0.8872    118153
+weighted avg     0.9923    0.9883    0.9895    118153
+
+Confusion Matrix:
+[[114329   1349]
+ [    28   2447]]
+
+Combined Classification Report:
+Accuracy: 0.9554
+Precision: 0.9439
+Recall: 0.9554
+F1 Score: 0.9461
+F2 Score: 0.9513
+
+              precision    recall  f1-score   support
+
+           0     0.9635    0.9909    0.9770   6148305
+           1     0.5217    0.2265    0.3159    263382
+           2     0.6446    0.0817    0.1451     29944
+
+    accuracy                         0.9554   6441631
+   macro avg     0.7099    0.4331    0.4793   6441631
+weighted avg     0.9439    0.9554    0.9461   6441631
+
+Confusion Matrix:
+[[6092393   54664    1248]
+ [ 203616   59665     101]
+ [  27469      28    2447]]
+
+------ Stage 2 with Logistic Regression ------
+Training Time: 30.24934 seconds
+Accuracy: 0.9755
+Precision: 0.9774
+Recall: 0.9755
+F1 Score: 0.9764
+F2 Score: 0.9759
+
+              precision    recall  f1-score   support
+
+           0     0.9892    0.9858    0.9875    115678
+           1     0.4274    0.4958    0.4590      2475
+
+    accuracy                         0.9755    118153
+   macro avg     0.7083    0.7408    0.7233    118153
+weighted avg     0.9774    0.9755    0.9764    118153
+
+Confusion Matrix:
+[[114034   1644]
+ [  1248   1227]]
+
+Combined Classification Report:
+Accuracy: 0.9552
+Precision: 0.9427
+Recall: 0.9552
+F1 Score: 0.9457
+F2 Score: 0.9511
+
+              precision    recall  f1-score   support
+
+           0     0.9635    0.9909    0.9770   6148305
+           1     0.5166    0.2261    0.3145    263382
+           2     0.4274    0.0410    0.0748     29944
+
+    accuracy                         0.9552   6441631
+   macro avg     0.6358    0.4193    0.4554   6441631
+weighted avg     0.9427    0.9552    0.9457   6441631
+
+Confusion Matrix:
+[[6092393   54481    1431]
+ [ 203616   59553     213]
+ [  27469    1248    1227]]
 
 All loops completed.

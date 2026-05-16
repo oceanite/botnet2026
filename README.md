@@ -34,3 +34,29 @@ Before running this application, make sure you have installed the following depe
 
 6. **Evaluasi Model**
 	-	Finally, run `final_classification_test.py` to test the model’s performance on the prepared test data.
+
+
+dataset:
+- combined_train.csv
+- train-test.csv
+- train-train.csv
+- test data from ctu-13, ncc, and ncc-2
+
+data splitting:
+- combined_train.csv --(train_train_test_maker.ipynb)--> train-train.csv & train-test.csv
+
+ensemble feature selection:
+- train-train.csv --(rank_aggragation.ipynb)--> table 3 (from SB-Net)
+- hasil dari rank aggregation --(borda_score.py)--> figure 6 (from SB-Net)
+
+cascade learner classification:
+- train-train.csv & train-test.csv --(looping_classification.py)--> table 4 & fig 7 (from SB-Net)
+
+- train-train.csv & train-test.csv with best model--(looping_features.py)--> table 5 & fig 8 (from SB-Net)
+result: 11 TotBytes, Dur, State, udp, SrcBytes, tcp, Dport, Sport, TotPkts, Label, Dir
+
+model evaluation:
+- test data from ctu-13, ncc, and ncc-2 & combined_Train.csv --(final_classification_test.py)--> table 6 & 7
+
+- table 9 & 10 from check_depth_29....py
+- figure 10 & 11 from RUS.ipynb & SMOTE.ipynb
